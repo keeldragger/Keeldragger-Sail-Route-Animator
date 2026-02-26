@@ -1,0 +1,2480 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:gpx xmlns:ns0="http://www.topografix.com/GPX/1/1" version="1.1" creator="filter_gpx_by_date" xmlns="http://www.topografix.com/GPX/1/1">
+  <ns0:trk>
+    <ns0:name>Leg2-MarquesasToRangiroa</ns0:name>
+    <ns0:trkseg>
+      <ns0:trkpt lat="-8.92088" lon="-140.1019">
+        <ns0:time>2025-04-19T00:58:19Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92091" lon="-140.10179">
+        <ns0:time>2025-04-19T01:57:49Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92093" lon="-140.10175">
+        <ns0:time>2025-04-19T02:57:20Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92096" lon="-140.10171">
+        <ns0:time>2025-04-19T03:57:20Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92085" lon="-140.10165">
+        <ns0:time>2025-04-19T04:57:50Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92073" lon="-140.10177">
+        <ns0:time>2025-04-19T05:57:21Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92131" lon="-140.10168">
+        <ns0:time>2025-04-19T06:57:51Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92114" lon="-140.1014">
+        <ns0:time>2025-04-19T07:57:21Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92098" lon="-140.10168">
+        <ns0:time>2025-04-19T08:57:51Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92113" lon="-140.10156">
+        <ns0:time>2025-04-19T09:57:35Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92136" lon="-140.10164">
+        <ns0:time>2025-04-19T10:57:05Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92126" lon="-140.10152">
+        <ns0:time>2025-04-19T11:57:35Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92134" lon="-140.10157">
+        <ns0:time>2025-04-19T12:57:37Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92132" lon="-140.1016">
+        <ns0:time>2025-04-19T13:57:08Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92126" lon="-140.10167">
+        <ns0:time>2025-04-19T14:57:09Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92137" lon="-140.10148">
+        <ns0:time>2025-04-19T15:57:39Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92131" lon="-140.10164">
+        <ns0:time>2025-04-19T16:57:40Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.9212" lon="-140.1016">
+        <ns0:time>2025-04-19T17:57:41Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.9212" lon="-140.10171">
+        <ns0:time>2025-04-19T18:55:38Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92128" lon="-140.1017">
+        <ns0:time>2025-04-19T18:57:42Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92113" lon="-140.1018">
+        <ns0:time>2025-04-19T19:05:45Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92112" lon="-140.10168">
+        <ns0:time>2025-04-19T19:15:46Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92122" lon="-140.1017">
+        <ns0:time>2025-04-19T19:25:48Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92111" lon="-140.10185">
+        <ns0:time>2025-04-19T19:35:47Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92121" lon="-140.10187">
+        <ns0:time>2025-04-19T19:45:50Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92109" lon="-140.10177">
+        <ns0:time>2025-04-19T19:55:52Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92115" lon="-140.1018">
+        <ns0:time>2025-04-19T19:57:26Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92096" lon="-140.10173">
+        <ns0:time>2025-04-19T20:05:55Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.92304" lon="-140.10114">
+        <ns0:time>2025-04-19T20:15:53Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.93691" lon="-140.09982">
+        <ns0:time>2025-04-19T20:25:55Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.95185" lon="-140.10321">
+        <ns0:time>2025-04-19T20:35:59Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.96731" lon="-140.11002">
+        <ns0:time>2025-04-19T20:45:59Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.98215" lon="-140.11966">
+        <ns0:time>2025-04-19T20:56:01Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.98322" lon="-140.12045">
+        <ns0:time>2025-04-19T20:57:26Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-8.99362" lon="-140.13148">
+        <ns0:time>2025-04-19T21:06:02Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.00388" lon="-140.14371">
+        <ns0:time>2025-04-19T21:16:03Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.01312" lon="-140.15757">
+        <ns0:time>2025-04-19T21:26:04Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.0218" lon="-140.17188">
+        <ns0:time>2025-04-19T21:36:07Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.03023" lon="-140.18638">
+        <ns0:time>2025-04-19T21:46:10Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.03907" lon="-140.20034">
+        <ns0:time>2025-04-19T21:56:11Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.03958" lon="-140.20099">
+        <ns0:time>2025-04-19T21:57:27Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.04888" lon="-140.2138">
+        <ns0:time>2025-04-19T22:06:09Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.0593" lon="-140.2272">
+        <ns0:time>2025-04-19T22:16:11Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.07035" lon="-140.24058">
+        <ns0:time>2025-04-19T22:26:15Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.08242" lon="-140.2536">
+        <ns0:time>2025-04-19T22:36:17Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.09392" lon="-140.26789">
+        <ns0:time>2025-04-19T22:46:18Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.10487" lon="-140.28363">
+        <ns0:time>2025-04-19T22:56:20Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.1053" lon="-140.28416">
+        <ns0:time>2025-04-19T22:57:27Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.11463" lon="-140.29935">
+        <ns0:time>2025-04-19T23:06:18Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.12488" lon="-140.31516">
+        <ns0:time>2025-04-19T23:16:22Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.13541" lon="-140.33084">
+        <ns0:time>2025-04-19T23:26:22Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.14592" lon="-140.34488">
+        <ns0:time>2025-04-19T23:36:26Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.15669" lon="-140.35857">
+        <ns0:time>2025-04-19T23:46:27Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.16696" lon="-140.37234">
+        <ns0:time>2025-04-19T23:56:29Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.1672" lon="-140.37263">
+        <ns0:time>2025-04-19T23:57:27Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.17878" lon="-140.38589">
+        <ns0:time>2025-04-20T00:06:31Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.19026" lon="-140.39967">
+        <ns0:time>2025-04-20T00:16:32Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.20117" lon="-140.41304">
+        <ns0:time>2025-04-20T00:26:33Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.21163" lon="-140.42751">
+        <ns0:time>2025-04-20T00:36:35Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.22293" lon="-140.4407">
+        <ns0:time>2025-04-20T00:46:36Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.2359" lon="-140.45274">
+        <ns0:time>2025-04-20T00:56:37Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.23603" lon="-140.45286">
+        <ns0:time>2025-04-20T00:57:27Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.24882" lon="-140.46418">
+        <ns0:time>2025-04-20T01:06:37Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.26054" lon="-140.47512">
+        <ns0:time>2025-04-20T01:16:39Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.27227" lon="-140.48572">
+        <ns0:time>2025-04-20T01:26:42Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.28265" lon="-140.49602">
+        <ns0:time>2025-04-20T01:36:42Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.29139" lon="-140.507">
+        <ns0:time>2025-04-20T01:46:41Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.29948" lon="-140.51805">
+        <ns0:time>2025-04-20T01:56:45Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.29965" lon="-140.51828">
+        <ns0:time>2025-04-20T01:57:27Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.30772" lon="-140.5283">
+        <ns0:time>2025-04-20T02:06:46Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.31508" lon="-140.5344">
+        <ns0:time>2025-04-20T02:16:48Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.32148" lon="-140.54342">
+        <ns0:time>2025-04-20T02:26:49Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.32525" lon="-140.55297">
+        <ns0:time>2025-04-20T02:36:50Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.33233" lon="-140.56238">
+        <ns0:time>2025-04-20T02:46:51Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.33973" lon="-140.57233">
+        <ns0:time>2025-04-20T02:56:54Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.33981" lon="-140.57238">
+        <ns0:time>2025-04-20T02:57:29Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.3468" lon="-140.58201">
+        <ns0:time>2025-04-20T03:06:55Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.35488" lon="-140.59437">
+        <ns0:time>2025-04-20T03:16:56Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.3634" lon="-140.6074">
+        <ns0:time>2025-04-20T03:26:57Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.37159" lon="-140.62076">
+        <ns0:time>2025-04-20T03:36:57Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.3798" lon="-140.63347">
+        <ns0:time>2025-04-20T03:46:59Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.38841" lon="-140.64682">
+        <ns0:time>2025-04-20T03:57:00Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.38836" lon="-140.64672">
+        <ns0:time>2025-04-20T03:57:29Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.39843" lon="-140.65956">
+        <ns0:time>2025-04-20T04:07:01Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.40825" lon="-140.67187">
+        <ns0:time>2025-04-20T04:17:02Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.41862" lon="-140.68477">
+        <ns0:time>2025-04-20T04:27:04Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.42899" lon="-140.69802">
+        <ns0:time>2025-04-20T04:37:06Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.43968" lon="-140.71026">
+        <ns0:time>2025-04-20T04:47:07Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.45175" lon="-140.72127">
+        <ns0:time>2025-04-20T04:57:09Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.45142" lon="-140.72113">
+        <ns0:time>2025-04-20T04:57:30Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.46195" lon="-140.73341">
+        <ns0:time>2025-04-20T05:07:12Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.47098" lon="-140.74651">
+        <ns0:time>2025-04-20T05:17:12Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.48046" lon="-140.75954">
+        <ns0:time>2025-04-20T05:27:10Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.49061" lon="-140.77213">
+        <ns0:time>2025-04-20T05:37:16Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.50108" lon="-140.78467">
+        <ns0:time>2025-04-20T05:47:16Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.51059" lon="-140.79549">
+        <ns0:time>2025-04-20T05:57:01Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.51116" lon="-140.79614">
+        <ns0:time>2025-04-20T05:57:17Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.51998" lon="-140.8082">
+        <ns0:time>2025-04-20T06:07:19Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.52824" lon="-140.82081">
+        <ns0:time>2025-04-20T06:17:21Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.53649" lon="-140.83304">
+        <ns0:time>2025-04-20T06:27:23Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.54482" lon="-140.84363">
+        <ns0:time>2025-04-20T06:37:24Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.55299" lon="-140.8539">
+        <ns0:time>2025-04-20T06:47:26Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.56195" lon="-140.86475">
+        <ns0:time>2025-04-20T06:57:28Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.56144" lon="-140.86423">
+        <ns0:time>2025-04-20T06:57:32Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.57085" lon="-140.87622">
+        <ns0:time>2025-04-20T07:07:30Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.5792" lon="-140.88817">
+        <ns0:time>2025-04-20T07:17:30Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.58455" lon="-140.90074">
+        <ns0:time>2025-04-20T07:27:32Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.59651" lon="-140.91189">
+        <ns0:time>2025-04-20T07:37:34Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.60653" lon="-140.92461">
+        <ns0:time>2025-04-20T07:47:36Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.61635" lon="-140.93628">
+        <ns0:time>2025-04-20T07:57:32Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.61698" lon="-140.93703">
+        <ns0:time>2025-04-20T07:57:36Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.62759" lon="-140.94865">
+        <ns0:time>2025-04-20T08:07:39Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.63608" lon="-140.96001">
+        <ns0:time>2025-04-20T08:17:38Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.64535" lon="-140.97395">
+        <ns0:time>2025-04-20T08:27:40Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.6544" lon="-140.98864">
+        <ns0:time>2025-04-20T08:37:43Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.66688" lon="-141.00209">
+        <ns0:time>2025-04-20T08:47:43Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.68026" lon="-141.01504">
+        <ns0:time>2025-04-20T08:57:44Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.67912" lon="-141.0141">
+        <ns0:time>2025-04-20T08:58:03Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.69314" lon="-141.02801">
+        <ns0:time>2025-04-20T09:07:45Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.70643" lon="-141.04098">
+        <ns0:time>2025-04-20T09:17:47Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.7186" lon="-141.05467">
+        <ns0:time>2025-04-20T09:27:49Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.73198" lon="-141.06836">
+        <ns0:time>2025-04-20T09:37:51Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.74618" lon="-141.08162">
+        <ns0:time>2025-04-20T09:47:49Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.75906" lon="-141.09398">
+        <ns0:time>2025-04-20T09:57:47Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.76061" lon="-141.09496">
+        <ns0:time>2025-04-20T09:57:53Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.77438" lon="-141.10868">
+        <ns0:time>2025-04-20T10:07:55Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.7871" lon="-141.12303">
+        <ns0:time>2025-04-20T10:17:56Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.80042" lon="-141.13691">
+        <ns0:time>2025-04-20T10:27:57Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.81266" lon="-141.15137">
+        <ns0:time>2025-04-20T10:37:59Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.82526" lon="-141.16545">
+        <ns0:time>2025-04-20T10:48:00Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.83519" lon="-141.17832">
+        <ns0:time>2025-04-20T10:57:48Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.83666" lon="-141.18007">
+        <ns0:time>2025-04-20T10:58:01Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.84801" lon="-141.19441">
+        <ns0:time>2025-04-20T11:08:01Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.85737" lon="-141.21002">
+        <ns0:time>2025-04-20T11:18:03Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.86662" lon="-141.22556">
+        <ns0:time>2025-04-20T11:28:06Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.87708" lon="-141.24028">
+        <ns0:time>2025-04-20T11:38:07Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.88904" lon="-141.25481">
+        <ns0:time>2025-04-20T11:48:08Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.89832" lon="-141.26785">
+        <ns0:time>2025-04-20T11:57:19Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.89977" lon="-141.27009">
+        <ns0:time>2025-04-20T11:58:10Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.91051" lon="-141.28563">
+        <ns0:time>2025-04-20T12:08:09Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.92358" lon="-141.30025">
+        <ns0:time>2025-04-20T12:18:12Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.93613" lon="-141.31478">
+        <ns0:time>2025-04-20T12:28:15Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.94814" lon="-141.32995">
+        <ns0:time>2025-04-20T12:38:15Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.95623" lon="-141.34676">
+        <ns0:time>2025-04-20T12:48:18Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.96296" lon="-141.35972">
+        <ns0:time>2025-04-20T12:57:19Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.964" lon="-141.36227">
+        <ns0:time>2025-04-20T12:58:18Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.97106" lon="-141.3782">
+        <ns0:time>2025-04-20T13:08:20Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.97877" lon="-141.39462">
+        <ns0:time>2025-04-20T13:18:22Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.9857" lon="-141.4111">
+        <ns0:time>2025-04-20T13:28:24Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-9.99419" lon="-141.42714">
+        <ns0:time>2025-04-20T13:38:25Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.00333" lon="-141.44268">
+        <ns0:time>2025-04-20T13:48:26Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.01208" lon="-141.4565">
+        <ns0:time>2025-04-20T13:57:19Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.01371" lon="-141.45935">
+        <ns0:time>2025-04-20T13:58:28Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.02472" lon="-141.47528">
+        <ns0:time>2025-04-20T14:08:28Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.03292" lon="-141.49167">
+        <ns0:time>2025-04-20T14:18:30Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.04293" lon="-141.5077">
+        <ns0:time>2025-04-20T14:28:32Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.0536" lon="-141.52356">
+        <ns0:time>2025-04-20T14:38:33Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.0622" lon="-141.54012">
+        <ns0:time>2025-04-20T14:48:32Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.072" lon="-141.55295">
+        <ns0:time>2025-04-20T14:57:21Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.07481" lon="-141.55543">
+        <ns0:time>2025-04-20T14:58:37Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.08904" lon="-141.569">
+        <ns0:time>2025-04-20T15:08:38Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.10163" lon="-141.58435">
+        <ns0:time>2025-04-20T15:18:40Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.11776" lon="-141.59562">
+        <ns0:time>2025-04-20T15:28:40Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.13265" lon="-141.60914">
+        <ns0:time>2025-04-20T15:38:44Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.14897" lon="-141.62095">
+        <ns0:time>2025-04-20T15:48:44Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.1609" lon="-141.63152">
+        <ns0:time>2025-04-20T15:57:21Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.16428" lon="-141.63383">
+        <ns0:time>2025-04-20T15:58:46Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.18019" lon="-141.64667">
+        <ns0:time>2025-04-20T16:08:47Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.19819" lon="-141.65539">
+        <ns0:time>2025-04-20T16:18:49Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.21695" lon="-141.66298">
+        <ns0:time>2025-04-20T16:28:50Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.22821" lon="-141.67992">
+        <ns0:time>2025-04-20T16:38:51Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.23936" lon="-141.69685">
+        <ns0:time>2025-04-20T16:48:54Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.2482" lon="-141.70972">
+        <ns0:time>2025-04-20T16:57:21Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.25072" lon="-141.71338">
+        <ns0:time>2025-04-20T16:58:54Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.25983" lon="-141.7304">
+        <ns0:time>2025-04-20T17:08:55Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.27185" lon="-141.74557">
+        <ns0:time>2025-04-20T17:18:57Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.28133" lon="-141.76186">
+        <ns0:time>2025-04-20T17:28:55Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.29179" lon="-141.77734">
+        <ns0:time>2025-04-20T17:39:01Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.30149" lon="-141.79311">
+        <ns0:time>2025-04-20T17:49:01Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.30948" lon="-141.80559">
+        <ns0:time>2025-04-20T17:57:21Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.31156" lon="-141.80888">
+        <ns0:time>2025-04-20T17:59:03Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.32182" lon="-141.8246">
+        <ns0:time>2025-04-20T18:09:07Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.33226" lon="-141.83938">
+        <ns0:time>2025-04-20T18:19:08Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.34191" lon="-141.85425">
+        <ns0:time>2025-04-20T18:29:09Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.35119" lon="-141.86847">
+        <ns0:time>2025-04-20T18:39:10Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.35955" lon="-141.8828">
+        <ns0:time>2025-04-20T18:49:12Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.36705" lon="-141.89323">
+        <ns0:time>2025-04-20T18:57:21Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.36921" lon="-141.89694">
+        <ns0:time>2025-04-20T18:59:14Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.37664" lon="-141.91187">
+        <ns0:time>2025-04-20T19:09:14Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.38404" lon="-141.92722">
+        <ns0:time>2025-04-20T19:19:15Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.39325" lon="-141.94192">
+        <ns0:time>2025-04-20T19:29:18Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.40311" lon="-141.95626">
+        <ns0:time>2025-04-20T19:39:20Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.41262" lon="-141.97099">
+        <ns0:time>2025-04-20T19:49:20Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.42107" lon="-141.98294">
+        <ns0:time>2025-04-20T19:57:33Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.42449" lon="-141.98633">
+        <ns0:time>2025-04-20T19:59:23Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.43816" lon="-142.0006">
+        <ns0:time>2025-04-20T20:09:24Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.45188" lon="-142.01464">
+        <ns0:time>2025-04-20T20:19:27Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.46412" lon="-142.02873">
+        <ns0:time>2025-04-20T20:29:29Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.47607" lon="-142.04281">
+        <ns0:time>2025-04-20T20:39:29Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.4874" lon="-142.05657">
+        <ns0:time>2025-04-20T20:49:30Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.49604" lon="-142.06644">
+        <ns0:time>2025-04-20T20:57:05Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.49965" lon="-142.07041">
+        <ns0:time>2025-04-20T20:59:30Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.51108" lon="-142.0849">
+        <ns0:time>2025-04-20T21:09:32Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.52164" lon="-142.09845">
+        <ns0:time>2025-04-20T21:19:35Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.53202" lon="-142.11163">
+        <ns0:time>2025-04-20T21:29:28Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.54258" lon="-142.12559">
+        <ns0:time>2025-04-20T21:39:38Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.55184" lon="-142.13986">
+        <ns0:time>2025-04-20T21:49:40Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.5587" lon="-142.14974">
+        <ns0:time>2025-04-20T21:57:35Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.56112" lon="-142.15417">
+        <ns0:time>2025-04-20T21:59:42Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.57026" lon="-142.16839">
+        <ns0:time>2025-04-20T22:09:42Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.58014" lon="-142.1817">
+        <ns0:time>2025-04-20T22:19:45Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.59045" lon="-142.19494">
+        <ns0:time>2025-04-20T22:29:43Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.60062" lon="-142.20824">
+        <ns0:time>2025-04-20T22:39:46Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.61114" lon="-142.22136">
+        <ns0:time>2025-04-20T22:49:48Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.61732" lon="-142.23045">
+        <ns0:time>2025-04-20T22:57:05Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.62015" lon="-142.23477">
+        <ns0:time>2025-04-20T22:59:49Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.62963" lon="-142.24775">
+        <ns0:time>2025-04-20T23:09:49Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.63913" lon="-142.26209">
+        <ns0:time>2025-04-20T23:19:53Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.64946" lon="-142.27565">
+        <ns0:time>2025-04-20T23:29:53Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.65882" lon="-142.28982">
+        <ns0:time>2025-04-20T23:39:56Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.66808" lon="-142.30409">
+        <ns0:time>2025-04-20T23:49:52Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.67401" lon="-142.31396">
+        <ns0:time>2025-04-20T23:57:35Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.67776" lon="-142.31864">
+        <ns0:time>2025-04-21T00:00:12Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.68768" lon="-142.33308">
+        <ns0:time>2025-04-21T00:10:12Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.6988" lon="-142.34752">
+        <ns0:time>2025-04-21T00:20:13Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.71033" lon="-142.36267">
+        <ns0:time>2025-04-21T00:30:16Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.72227" lon="-142.3768">
+        <ns0:time>2025-04-21T00:40:18Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.73394" lon="-142.39101">
+        <ns0:time>2025-04-21T00:50:18Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.74124" lon="-142.39972">
+        <ns0:time>2025-04-21T00:57:35Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.74566" lon="-142.40445">
+        <ns0:time>2025-04-21T01:00:19Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.75815" lon="-142.41804">
+        <ns0:time>2025-04-21T01:10:20Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.76998" lon="-142.43318">
+        <ns0:time>2025-04-21T01:20:23Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.78163" lon="-142.44786">
+        <ns0:time>2025-04-21T01:30:24Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.79444" lon="-142.46224">
+        <ns0:time>2025-04-21T01:40:25Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.80721" lon="-142.47598">
+        <ns0:time>2025-04-21T01:50:26Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.81642" lon="-142.48423">
+        <ns0:time>2025-04-21T01:57:36Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.82123" lon="-142.48864">
+        <ns0:time>2025-04-21T02:00:27Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.83507" lon="-142.50165">
+        <ns0:time>2025-04-21T02:10:30Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.84677" lon="-142.51508">
+        <ns0:time>2025-04-21T02:20:31Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.85964" lon="-142.52922">
+        <ns0:time>2025-04-21T02:30:34Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.87301" lon="-142.54266">
+        <ns0:time>2025-04-21T02:40:34Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.88672" lon="-142.55584">
+        <ns0:time>2025-04-21T02:50:37Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.89586" lon="-142.56352">
+        <ns0:time>2025-04-21T02:57:37Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.9003" lon="-142.56832">
+        <ns0:time>2025-04-21T03:00:38Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.91306" lon="-142.58147">
+        <ns0:time>2025-04-21T03:10:40Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.92409" lon="-142.59531">
+        <ns0:time>2025-04-21T03:20:39Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.9355" lon="-142.61026">
+        <ns0:time>2025-04-21T03:30:41Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.94814" lon="-142.62474">
+        <ns0:time>2025-04-21T03:40:41Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.96018" lon="-142.63823">
+        <ns0:time>2025-04-21T03:50:43Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-10.9677" lon="-142.64679">
+        <ns0:time>2025-04-21T03:57:07Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.04075" lon="-142.72594">
+        <ns0:time>2025-04-21T04:57:50Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.1314" lon="-142.79552">
+        <ns0:time>2025-04-21T05:57:21Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.19103" lon="-142.87821">
+        <ns0:time>2025-04-21T06:57:21Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.25698" lon="-142.95409">
+        <ns0:time>2025-04-21T07:57:21Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.32925" lon="-143.02523">
+        <ns0:time>2025-04-21T08:57:21Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.33809" lon="-143.03163">
+        <ns0:time>2025-04-21T09:03:26Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.35117" lon="-143.0425">
+        <ns0:time>2025-04-21T09:13:31Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.36327" lon="-143.05342">
+        <ns0:time>2025-04-21T09:23:32Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.37453" lon="-143.06522">
+        <ns0:time>2025-04-21T09:33:33Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.38668" lon="-143.07682">
+        <ns0:time>2025-04-21T09:43:34Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.39835" lon="-143.08784">
+        <ns0:time>2025-04-21T09:53:36Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.4024" lon="-143.09131">
+        <ns0:time>2025-04-21T09:57:17Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.41099" lon="-143.09873">
+        <ns0:time>2025-04-21T10:03:36Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.42165" lon="-143.11048">
+        <ns0:time>2025-04-21T10:13:38Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.43194" lon="-143.12179">
+        <ns0:time>2025-04-21T10:23:38Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.44105" lon="-143.13338">
+        <ns0:time>2025-04-21T10:33:41Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.44914" lon="-143.14551">
+        <ns0:time>2025-04-21T10:43:41Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.45824" lon="-143.1578">
+        <ns0:time>2025-04-21T10:53:44Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.46073" lon="-143.16148">
+        <ns0:time>2025-04-21T10:57:22Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.46722" lon="-143.17012">
+        <ns0:time>2025-04-21T11:03:43Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.47877" lon="-143.18091">
+        <ns0:time>2025-04-21T11:13:47Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.49053" lon="-143.1908">
+        <ns0:time>2025-04-21T11:23:48Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.50267" lon="-143.19971">
+        <ns0:time>2025-04-21T11:33:50Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.51342" lon="-143.21012">
+        <ns0:time>2025-04-21T11:43:51Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.52291" lon="-143.22116">
+        <ns0:time>2025-04-21T11:53:54Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.52578" lon="-143.22431">
+        <ns0:time>2025-04-21T11:57:10Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.53347" lon="-143.23244">
+        <ns0:time>2025-04-21T12:03:56Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.54382" lon="-143.24372">
+        <ns0:time>2025-04-21T12:13:57Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.55346" lon="-143.25581">
+        <ns0:time>2025-04-21T12:23:59Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.5624" lon="-143.26782">
+        <ns0:time>2025-04-21T12:34:00Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.57211" lon="-143.2797">
+        <ns0:time>2025-04-21T12:44:02Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.58148" lon="-143.29241">
+        <ns0:time>2025-04-21T12:54:02Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.58341" lon="-143.29605">
+        <ns0:time>2025-04-21T12:57:10Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.59099" lon="-143.30519">
+        <ns0:time>2025-04-21T13:04:04Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.59968" lon="-143.31868">
+        <ns0:time>2025-04-21T13:14:05Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.60958" lon="-143.33317">
+        <ns0:time>2025-04-21T13:24:06Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.61996" lon="-143.34672">
+        <ns0:time>2025-04-21T13:34:07Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.62981" lon="-143.36141">
+        <ns0:time>2025-04-21T13:44:10Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.6399" lon="-143.37491">
+        <ns0:time>2025-04-21T13:54:11Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.64239" lon="-143.37849">
+        <ns0:time>2025-04-21T13:57:10Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.64955" lon="-143.38859">
+        <ns0:time>2025-04-21T14:04:13Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.66061" lon="-143.40199">
+        <ns0:time>2025-04-21T14:14:14Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.67242" lon="-143.41435">
+        <ns0:time>2025-04-21T14:24:16Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.68478" lon="-143.42636">
+        <ns0:time>2025-04-21T14:34:18Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.69922" lon="-143.43692">
+        <ns0:time>2025-04-21T14:44:19Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.71285" lon="-143.44778">
+        <ns0:time>2025-04-21T14:54:19Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.71618" lon="-143.45082">
+        <ns0:time>2025-04-21T14:57:10Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.7261" lon="-143.45991">
+        <ns0:time>2025-04-21T15:04:21Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.7399" lon="-143.47143">
+        <ns0:time>2025-04-21T15:14:23Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.75155" lon="-143.48468">
+        <ns0:time>2025-04-21T15:24:24Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.76479" lon="-143.49742">
+        <ns0:time>2025-04-21T15:34:25Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.77635" lon="-143.51029">
+        <ns0:time>2025-04-21T15:44:27Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.78767" lon="-143.52391">
+        <ns0:time>2025-04-21T15:54:28Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.79023" lon="-143.52684">
+        <ns0:time>2025-04-21T15:57:12Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.79923" lon="-143.53677">
+        <ns0:time>2025-04-21T16:04:30Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.81256" lon="-143.54853">
+        <ns0:time>2025-04-21T16:14:31Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.82625" lon="-143.56033">
+        <ns0:time>2025-04-21T16:24:33Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.83956" lon="-143.57302">
+        <ns0:time>2025-04-21T16:34:34Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.85332" lon="-143.58497">
+        <ns0:time>2025-04-21T16:44:36Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.86791" lon="-143.59584">
+        <ns0:time>2025-04-21T16:54:37Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.87033" lon="-143.59852">
+        <ns0:time>2025-04-21T16:57:42Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.87937" lon="-143.6088">
+        <ns0:time>2025-04-21T17:04:39Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.8914" lon="-143.62222">
+        <ns0:time>2025-04-21T17:14:39Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.90312" lon="-143.63645">
+        <ns0:time>2025-04-21T17:24:41Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.91493" lon="-143.6496">
+        <ns0:time>2025-04-21T17:34:40Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.92575" lon="-143.66394">
+        <ns0:time>2025-04-21T17:44:44Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-11.93904" lon="-143.68088">
+        <ns0:time>2025-04-21T17:57:43Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.00672" lon="-143.7588">
+        <ns0:time>2025-04-21T18:57:15Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.0849" lon="-143.82959">
+        <ns0:time>2025-04-21T19:57:28Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.09118" lon="-143.83487">
+        <ns0:time>2025-04-21T20:01:56Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.10404" lon="-143.84547">
+        <ns0:time>2025-04-21T20:12:00Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.11759" lon="-143.85459">
+        <ns0:time>2025-04-21T20:22:01Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.12847" lon="-143.86404">
+        <ns0:time>2025-04-21T20:32:02Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.12963" lon="-143.87282">
+        <ns0:time>2025-04-21T20:42:04Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.12797" lon="-143.88773">
+        <ns0:time>2025-04-21T20:52:06Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.12769" lon="-143.89451">
+        <ns0:time>2025-04-21T20:57:34Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.12643" lon="-143.90215">
+        <ns0:time>2025-04-21T21:02:06Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.1254" lon="-143.91621">
+        <ns0:time>2025-04-21T21:12:08Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.12303" lon="-143.93061">
+        <ns0:time>2025-04-21T21:22:07Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.12062" lon="-143.94563">
+        <ns0:time>2025-04-21T21:32:11Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.11811" lon="-143.96131">
+        <ns0:time>2025-04-21T21:42:12Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.11576" lon="-143.97633">
+        <ns0:time>2025-04-21T21:52:13Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.11454" lon="-143.98294">
+        <ns0:time>2025-04-21T21:57:34Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.11319" lon="-143.99083">
+        <ns0:time>2025-04-21T22:02:14Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.11091" lon="-144.00511">
+        <ns0:time>2025-04-21T22:12:17Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.10812" lon="-144.01975">
+        <ns0:time>2025-04-21T22:22:18Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.10582" lon="-144.03345">
+        <ns0:time>2025-04-21T22:32:20Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.10358" lon="-144.04648">
+        <ns0:time>2025-04-21T22:42:20Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.10176" lon="-144.05908">
+        <ns0:time>2025-04-21T22:52:24Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.10098" lon="-144.06418">
+        <ns0:time>2025-04-21T22:57:34Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.09957" lon="-144.07193">
+        <ns0:time>2025-04-21T23:02:24Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.09725" lon="-144.08576">
+        <ns0:time>2025-04-21T23:12:27Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.0949" lon="-144.09841">
+        <ns0:time>2025-04-21T23:22:27Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.09244" lon="-144.11118">
+        <ns0:time>2025-04-21T23:32:29Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.08957" lon="-144.12441">
+        <ns0:time>2025-04-21T23:42:30Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.0915" lon="-144.13641">
+        <ns0:time>2025-04-21T23:52:31Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.09448" lon="-144.14117">
+        <ns0:time>2025-04-21T23:57:34Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.09824" lon="-144.14713">
+        <ns0:time>2025-04-22T00:02:31Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.10509" lon="-144.15753">
+        <ns0:time>2025-04-22T00:12:34Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.11174" lon="-144.16748">
+        <ns0:time>2025-04-22T00:22:35Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.11839" lon="-144.1771">
+        <ns0:time>2025-04-22T00:32:35Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.12483" lon="-144.1864">
+        <ns0:time>2025-04-22T00:42:37Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.13131" lon="-144.19575">
+        <ns0:time>2025-04-22T00:52:39Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.1343" lon="-144.20003">
+        <ns0:time>2025-04-22T00:57:34Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.13817" lon="-144.2056">
+        <ns0:time>2025-04-22T01:02:40Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.14512" lon="-144.21553">
+        <ns0:time>2025-04-22T01:12:44Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.15186" lon="-144.22489">
+        <ns0:time>2025-04-22T01:22:44Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.15859" lon="-144.23435">
+        <ns0:time>2025-04-22T01:32:49Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.16498" lon="-144.24343">
+        <ns0:time>2025-04-22T01:42:50Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.17164" lon="-144.25254">
+        <ns0:time>2025-04-22T01:52:51Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.17462" lon="-144.25657">
+        <ns0:time>2025-04-22T01:57:34Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.17868" lon="-144.26216">
+        <ns0:time>2025-04-22T02:02:52Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.1854" lon="-144.27132">
+        <ns0:time>2025-04-22T02:12:54Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.19184" lon="-144.28027">
+        <ns0:time>2025-04-22T02:22:55Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.19859" lon="-144.28914">
+        <ns0:time>2025-04-22T02:32:57Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.2074" lon="-144.30107">
+        <ns0:time>2025-04-22T02:42:57Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.21672" lon="-144.31345">
+        <ns0:time>2025-04-22T02:53:00Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.2205" lon="-144.31837">
+        <ns0:time>2025-04-22T02:58:34Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.22632" lon="-144.32579">
+        <ns0:time>2025-04-22T03:03:01Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.23582" lon="-144.338">
+        <ns0:time>2025-04-22T03:13:03Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.24562" lon="-144.35028">
+        <ns0:time>2025-04-22T03:23:04Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.25471" lon="-144.36242">
+        <ns0:time>2025-04-22T03:33:05Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.26355" lon="-144.3745">
+        <ns0:time>2025-04-22T03:43:06Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.27253" lon="-144.38707">
+        <ns0:time>2025-04-22T03:53:07Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.27604" lon="-144.39187">
+        <ns0:time>2025-04-22T03:57:34Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.28182" lon="-144.39968">
+        <ns0:time>2025-04-22T04:03:08Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.29093" lon="-144.41253">
+        <ns0:time>2025-04-22T04:13:09Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.30047" lon="-144.4257">
+        <ns0:time>2025-04-22T04:23:12Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.30926" lon="-144.4381">
+        <ns0:time>2025-04-22T04:33:13Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.3185" lon="-144.45066">
+        <ns0:time>2025-04-22T04:43:15Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.32799" lon="-144.46298">
+        <ns0:time>2025-04-22T04:53:16Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.33159" lon="-144.46754">
+        <ns0:time>2025-04-22T04:58:05Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.3359" lon="-144.47325">
+        <ns0:time>2025-04-22T05:03:16Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.34093" lon="-144.47967">
+        <ns0:time>2025-04-22T05:13:18Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.34678" lon="-144.48599">
+        <ns0:time>2025-04-22T05:23:20Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.35244" lon="-144.49293">
+        <ns0:time>2025-04-22T05:33:20Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.3577" lon="-144.49944">
+        <ns0:time>2025-04-22T05:43:24Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.36315" lon="-144.50614">
+        <ns0:time>2025-04-22T05:53:25Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.36497" lon="-144.5085">
+        <ns0:time>2025-04-22T05:57:35Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.36839" lon="-144.51255">
+        <ns0:time>2025-04-22T06:03:25Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.37283" lon="-144.51949">
+        <ns0:time>2025-04-22T06:13:27Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.37744" lon="-144.52657">
+        <ns0:time>2025-04-22T06:23:29Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.38172" lon="-144.53342">
+        <ns0:time>2025-04-22T06:33:30Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.38613" lon="-144.5403">
+        <ns0:time>2025-04-22T06:43:32Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.39058" lon="-144.54684">
+        <ns0:time>2025-04-22T06:53:33Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.39214" lon="-144.54911">
+        <ns0:time>2025-04-22T06:57:06Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.39544" lon="-144.5541">
+        <ns0:time>2025-04-22T07:03:35Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.40028" lon="-144.56117">
+        <ns0:time>2025-04-22T07:13:36Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.40535" lon="-144.56851">
+        <ns0:time>2025-04-22T07:23:37Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.41015" lon="-144.57564">
+        <ns0:time>2025-04-22T07:33:38Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.41538" lon="-144.58308">
+        <ns0:time>2025-04-22T07:43:40Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.42061" lon="-144.5905">
+        <ns0:time>2025-04-22T07:53:41Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.42238" lon="-144.59284">
+        <ns0:time>2025-04-22T07:57:36Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.42641" lon="-144.59815">
+        <ns0:time>2025-04-22T08:03:43Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.43256" lon="-144.60597">
+        <ns0:time>2025-04-22T08:13:44Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.43863" lon="-144.61354">
+        <ns0:time>2025-04-22T08:23:45Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.44469" lon="-144.62125">
+        <ns0:time>2025-04-22T08:33:46Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.45059" lon="-144.62878">
+        <ns0:time>2025-04-22T08:43:48Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.4564" lon="-144.63658">
+        <ns0:time>2025-04-22T08:53:51Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.45814" lon="-144.63882">
+        <ns0:time>2025-04-22T08:57:45Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.46218" lon="-144.64416">
+        <ns0:time>2025-04-22T09:03:51Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.46787" lon="-144.65184">
+        <ns0:time>2025-04-22T09:13:52Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.47355" lon="-144.65938">
+        <ns0:time>2025-04-22T09:23:55Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.47915" lon="-144.66688">
+        <ns0:time>2025-04-22T09:33:56Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.48444" lon="-144.67401">
+        <ns0:time>2025-04-22T09:43:59Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.48964" lon="-144.68078">
+        <ns0:time>2025-04-22T09:53:59Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.49092" lon="-144.68261">
+        <ns0:time>2025-04-22T09:57:47Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.49488" lon="-144.68774">
+        <ns0:time>2025-04-22T10:04:02Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.50011" lon="-144.69462">
+        <ns0:time>2025-04-22T10:14:02Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.50496" lon="-144.70105">
+        <ns0:time>2025-04-22T10:24:04Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.51024" lon="-144.70824">
+        <ns0:time>2025-04-22T10:34:07Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.51539" lon="-144.71521">
+        <ns0:time>2025-04-22T10:44:09Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.52117" lon="-144.72281">
+        <ns0:time>2025-04-22T10:54:09Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.52251" lon="-144.7247">
+        <ns0:time>2025-04-22T10:57:17Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.52635" lon="-144.73002">
+        <ns0:time>2025-04-22T11:04:11Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.53141" lon="-144.73717">
+        <ns0:time>2025-04-22T11:14:11Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.53611" lon="-144.74352">
+        <ns0:time>2025-04-22T11:24:14Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.54074" lon="-144.74985">
+        <ns0:time>2025-04-22T11:34:15Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.54528" lon="-144.75609">
+        <ns0:time>2025-04-22T11:44:17Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.5497" lon="-144.76228">
+        <ns0:time>2025-04-22T11:54:18Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.55077" lon="-144.76385">
+        <ns0:time>2025-04-22T11:57:17Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.5538" lon="-144.76848">
+        <ns0:time>2025-04-22T12:04:20Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.55794" lon="-144.77438">
+        <ns0:time>2025-04-22T12:14:22Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.56272" lon="-144.78153">
+        <ns0:time>2025-04-22T12:24:22Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.567" lon="-144.7884">
+        <ns0:time>2025-04-22T12:34:25Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.57107" lon="-144.79499">
+        <ns0:time>2025-04-22T12:44:26Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.57477" lon="-144.80133">
+        <ns0:time>2025-04-22T12:54:25Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.5755" lon="-144.8026">
+        <ns0:time>2025-04-22T12:57:17Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.57822" lon="-144.80732">
+        <ns0:time>2025-04-22T13:04:28Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.58222" lon="-144.8141">
+        <ns0:time>2025-04-22T13:14:29Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.58567" lon="-144.82032">
+        <ns0:time>2025-04-22T13:24:30Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.58915" lon="-144.82655">
+        <ns0:time>2025-04-22T13:34:32Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.59277" lon="-144.83298">
+        <ns0:time>2025-04-22T13:44:32Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.59748" lon="-144.83892">
+        <ns0:time>2025-04-22T13:54:45Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.59856" lon="-144.84029">
+        <ns0:time>2025-04-22T13:57:47Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.602" lon="-144.8447">
+        <ns0:time>2025-04-22T14:04:37Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.60596" lon="-144.85003">
+        <ns0:time>2025-04-22T14:14:37Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.61006" lon="-144.85559">
+        <ns0:time>2025-04-22T14:24:39Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.61464" lon="-144.86159">
+        <ns0:time>2025-04-22T14:34:42Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.61894" lon="-144.86741">
+        <ns0:time>2025-04-22T14:44:42Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.62264" lon="-144.8728">
+        <ns0:time>2025-04-22T14:54:45Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.62349" lon="-144.87397">
+        <ns0:time>2025-04-22T14:57:21Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.62738" lon="-144.8791">
+        <ns0:time>2025-04-22T15:04:46Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.63206" lon="-144.88531">
+        <ns0:time>2025-04-22T15:14:48Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.63616" lon="-144.89115">
+        <ns0:time>2025-04-22T15:24:49Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.64036" lon="-144.89707">
+        <ns0:time>2025-04-22T15:34:51Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.64456" lon="-144.90313">
+        <ns0:time>2025-04-22T15:44:51Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.64874" lon="-144.90888">
+        <ns0:time>2025-04-22T15:54:52Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.64968" lon="-144.91014">
+        <ns0:time>2025-04-22T15:57:21Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.65366" lon="-144.91545">
+        <ns0:time>2025-04-22T16:04:56Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.65806" lon="-144.92182">
+        <ns0:time>2025-04-22T16:14:56Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.66257" lon="-144.92824">
+        <ns0:time>2025-04-22T16:24:57Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.66697" lon="-144.93438">
+        <ns0:time>2025-04-22T16:34:58Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.6711" lon="-144.94005">
+        <ns0:time>2025-04-22T16:45:01Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.67543" lon="-144.94549">
+        <ns0:time>2025-04-22T16:55:03Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.67611" lon="-144.94647">
+        <ns0:time>2025-04-22T16:57:07Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.67722" lon="-144.94857">
+        <ns0:time>2025-04-22T17:05:05Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.6779" lon="-144.95078">
+        <ns0:time>2025-04-22T17:15:05Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.67899" lon="-144.95289">
+        <ns0:time>2025-04-22T17:25:08Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.68112" lon="-144.95514">
+        <ns0:time>2025-04-22T17:35:09Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.68334" lon="-144.95777">
+        <ns0:time>2025-04-22T17:45:10Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.68446" lon="-144.9601">
+        <ns0:time>2025-04-22T17:55:11Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.68458" lon="-144.96035">
+        <ns0:time>2025-04-22T17:57:37Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.68421" lon="-144.96364">
+        <ns0:time>2025-04-22T18:05:13Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.69313" lon="-144.97517">
+        <ns0:time>2025-04-22T18:15:16Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.7024" lon="-144.98648">
+        <ns0:time>2025-04-22T18:25:15Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.71278" lon="-144.99662">
+        <ns0:time>2025-04-22T18:35:18Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.72339" lon="-145.00634">
+        <ns0:time>2025-04-22T18:45:21Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.7339" lon="-145.01587">
+        <ns0:time>2025-04-22T18:55:22Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.73567" lon="-145.01748">
+        <ns0:time>2025-04-22T18:57:37Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.74462" lon="-145.02548">
+        <ns0:time>2025-04-22T19:05:23Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.75548" lon="-145.03515">
+        <ns0:time>2025-04-22T19:15:24Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.76676" lon="-145.04396">
+        <ns0:time>2025-04-22T19:25:26Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.77797" lon="-145.05287">
+        <ns0:time>2025-04-22T19:35:28Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.78886" lon="-145.0617">
+        <ns0:time>2025-04-22T19:45:29Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.79988" lon="-145.07054">
+        <ns0:time>2025-04-22T19:55:30Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.80129" lon="-145.07168">
+        <ns0:time>2025-04-22T19:57:19Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.81045" lon="-145.08006">
+        <ns0:time>2025-04-22T20:05:32Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.81931" lon="-145.09148">
+        <ns0:time>2025-04-22T20:15:33Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.82828" lon="-145.10288">
+        <ns0:time>2025-04-22T20:25:35Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.83767" lon="-145.11391">
+        <ns0:time>2025-04-22T20:35:35Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.84889" lon="-145.12262">
+        <ns0:time>2025-04-22T20:45:38Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.85647" lon="-145.12619">
+        <ns0:time>2025-04-22T20:55:39Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.85776" lon="-145.12725">
+        <ns0:time>2025-04-22T20:57:20Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.86764" lon="-145.13561">
+        <ns0:time>2025-04-22T21:05:39Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.87913" lon="-145.14431">
+        <ns0:time>2025-04-22T21:15:43Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.89067" lon="-145.15297">
+        <ns0:time>2025-04-22T21:25:43Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.90232" lon="-145.16172">
+        <ns0:time>2025-04-22T21:35:45Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.91441" lon="-145.17071">
+        <ns0:time>2025-04-22T21:45:47Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.92662" lon="-145.17995">
+        <ns0:time>2025-04-22T21:55:48Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.92786" lon="-145.18092">
+        <ns0:time>2025-04-22T21:57:30Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.93874" lon="-145.18981">
+        <ns0:time>2025-04-22T22:05:50Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.94917" lon="-145.2019">
+        <ns0:time>2025-04-22T22:15:50Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.95968" lon="-145.21411">
+        <ns0:time>2025-04-22T22:25:54Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.9704" lon="-145.22637">
+        <ns0:time>2025-04-22T22:35:56Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.98087" lon="-145.23819">
+        <ns0:time>2025-04-22T22:45:56Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.99149" lon="-145.25008">
+        <ns0:time>2025-04-22T22:55:58Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-12.99238" lon="-145.25102">
+        <ns0:time>2025-04-22T22:57:09Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.00226" lon="-145.2617">
+        <ns0:time>2025-04-22T23:06:00Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.01286" lon="-145.27338">
+        <ns0:time>2025-04-22T23:16:01Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.02312" lon="-145.28529">
+        <ns0:time>2025-04-22T23:26:03Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.03336" lon="-145.29703">
+        <ns0:time>2025-04-22T23:36:04Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.04389" lon="-145.30889">
+        <ns0:time>2025-04-22T23:46:06Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.0546" lon="-145.32069">
+        <ns0:time>2025-04-22T23:56:08Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.05557" lon="-145.32177">
+        <ns0:time>2025-04-22T23:57:39Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.05898" lon="-145.32552">
+        <ns0:time>2025-04-23T00:00:10Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.06996" lon="-145.33742">
+        <ns0:time>2025-04-23T00:10:12Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.0807" lon="-145.34908">
+        <ns0:time>2025-04-23T00:20:14Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.09104" lon="-145.36091">
+        <ns0:time>2025-04-23T00:30:14Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.10157" lon="-145.37291">
+        <ns0:time>2025-04-23T00:40:17Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.11192" lon="-145.38473">
+        <ns0:time>2025-04-23T00:50:17Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.11874" lon="-145.39278">
+        <ns0:time>2025-04-23T00:57:39Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.1222" lon="-145.39679">
+        <ns0:time>2025-04-23T01:00:20Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.1327" lon="-145.40879">
+        <ns0:time>2025-04-23T01:10:22Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.14292" lon="-145.42055">
+        <ns0:time>2025-04-23T01:20:24Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.15314" lon="-145.43306">
+        <ns0:time>2025-04-23T01:30:26Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.16247" lon="-145.44532">
+        <ns0:time>2025-04-23T01:40:27Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.17203" lon="-145.45767">
+        <ns0:time>2025-04-23T01:50:28Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.17788" lon="-145.46535">
+        <ns0:time>2025-04-23T01:57:39Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.18145" lon="-145.46986">
+        <ns0:time>2025-04-23T02:00:30Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.19127" lon="-145.48212">
+        <ns0:time>2025-04-23T02:10:31Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.20102" lon="-145.49454">
+        <ns0:time>2025-04-23T02:20:32Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.21104" lon="-145.50675">
+        <ns0:time>2025-04-23T02:30:36Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.22109" lon="-145.51904">
+        <ns0:time>2025-04-23T02:40:35Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.2313" lon="-145.53118">
+        <ns0:time>2025-04-23T02:50:37Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.23648" lon="-145.53764">
+        <ns0:time>2025-04-23T02:57:45Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.23982" lon="-145.54173">
+        <ns0:time>2025-04-23T03:00:38Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.25022" lon="-145.55401">
+        <ns0:time>2025-04-23T03:10:40Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.26085" lon="-145.5669">
+        <ns0:time>2025-04-23T03:20:40Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.26939" lon="-145.57722">
+        <ns0:time>2025-04-23T03:30:43Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.27898" lon="-145.5883">
+        <ns0:time>2025-04-23T03:40:46Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.28908" lon="-145.60008">
+        <ns0:time>2025-04-23T03:50:47Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.29526" lon="-145.60734">
+        <ns0:time>2025-04-23T03:57:16Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.29905" lon="-145.61212">
+        <ns0:time>2025-04-23T04:00:48Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.30849" lon="-145.62327">
+        <ns0:time>2025-04-23T04:10:51Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.31769" lon="-145.63436">
+        <ns0:time>2025-04-23T04:20:52Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.32691" lon="-145.64577">
+        <ns0:time>2025-04-23T04:30:52Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.33652" lon="-145.65769">
+        <ns0:time>2025-04-23T04:40:53Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.34617" lon="-145.6697">
+        <ns0:time>2025-04-23T04:50:56Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.3521" lon="-145.67728">
+        <ns0:time>2025-04-23T04:57:47Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.35588" lon="-145.68208">
+        <ns0:time>2025-04-23T05:00:57Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.36574" lon="-145.69431">
+        <ns0:time>2025-04-23T05:11:00Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.37553" lon="-145.70649">
+        <ns0:time>2025-04-23T05:21:00Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.38515" lon="-145.71889">
+        <ns0:time>2025-04-23T05:31:02Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.3946" lon="-145.73136">
+        <ns0:time>2025-04-23T05:41:03Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.40398" lon="-145.74378">
+        <ns0:time>2025-04-23T05:51:05Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.40918" lon="-145.75081">
+        <ns0:time>2025-04-23T05:57:20Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.41315" lon="-145.75625">
+        <ns0:time>2025-04-23T06:01:07Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.4224" lon="-145.76839">
+        <ns0:time>2025-04-23T06:11:08Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.43176" lon="-145.78063">
+        <ns0:time>2025-04-23T06:21:10Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.44106" lon="-145.79277">
+        <ns0:time>2025-04-23T06:31:13Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.45028" lon="-145.80494">
+        <ns0:time>2025-04-23T06:41:14Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.45976" lon="-145.81696">
+        <ns0:time>2025-04-23T06:51:16Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.46503" lon="-145.82366">
+        <ns0:time>2025-04-23T06:57:30Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.46934" lon="-145.82912">
+        <ns0:time>2025-04-23T07:01:18Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.47884" lon="-145.84104">
+        <ns0:time>2025-04-23T07:11:17Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.48888" lon="-145.8531">
+        <ns0:time>2025-04-23T07:21:20Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.49895" lon="-145.86501">
+        <ns0:time>2025-04-23T07:31:23Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.50877" lon="-145.8769">
+        <ns0:time>2025-04-23T07:41:22Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.51862" lon="-145.88886">
+        <ns0:time>2025-04-23T07:51:26Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.52397" lon="-145.89557">
+        <ns0:time>2025-04-23T07:57:30Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.528" lon="-145.90069">
+        <ns0:time>2025-04-23T08:01:26Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.53781" lon="-145.91317">
+        <ns0:time>2025-04-23T08:11:27Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.54792" lon="-145.9259">
+        <ns0:time>2025-04-23T08:21:28Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.5581" lon="-145.93917">
+        <ns0:time>2025-04-23T08:31:30Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.56769" lon="-145.9516">
+        <ns0:time>2025-04-23T08:41:32Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.57642" lon="-145.96316">
+        <ns0:time>2025-04-23T08:51:34Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.58108" lon="-145.96927">
+        <ns0:time>2025-04-23T08:58:02Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.58497" lon="-145.97446">
+        <ns0:time>2025-04-23T09:01:38Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.59374" lon="-145.98596">
+        <ns0:time>2025-04-23T09:11:40Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.60259" lon="-145.99748">
+        <ns0:time>2025-04-23T09:21:40Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.61147" lon="-146.00921">
+        <ns0:time>2025-04-23T09:31:41Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.62019" lon="-146.02102">
+        <ns0:time>2025-04-23T09:41:43Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.62892" lon="-146.03318">
+        <ns0:time>2025-04-23T09:51:44Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.63344" lon="-146.03938">
+        <ns0:time>2025-04-23T09:57:15Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.6378" lon="-146.04537">
+        <ns0:time>2025-04-23T10:01:45Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.64678" lon="-146.05729">
+        <ns0:time>2025-04-23T10:11:48Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.6558" lon="-146.06908">
+        <ns0:time>2025-04-23T10:21:49Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.66475" lon="-146.08084">
+        <ns0:time>2025-04-23T10:31:52Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.67366" lon="-146.0927">
+        <ns0:time>2025-04-23T10:41:52Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.6825" lon="-146.10459">
+        <ns0:time>2025-04-23T10:51:54Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.68685" lon="-146.11038">
+        <ns0:time>2025-04-23T10:57:51Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.6914" lon="-146.11652">
+        <ns0:time>2025-04-23T11:01:55Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.70033" lon="-146.12854">
+        <ns0:time>2025-04-23T11:11:55Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.70918" lon="-146.14063">
+        <ns0:time>2025-04-23T11:21:59Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.71804" lon="-146.15281">
+        <ns0:time>2025-04-23T11:32:01Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.72689" lon="-146.16492">
+        <ns0:time>2025-04-23T11:42:02Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.73552" lon="-146.17707">
+        <ns0:time>2025-04-23T11:52:03Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.73963" lon="-146.1828">
+        <ns0:time>2025-04-23T11:57:22Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.74409" lon="-146.18919">
+        <ns0:time>2025-04-23T12:02:05Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.75292" lon="-146.20145">
+        <ns0:time>2025-04-23T12:12:08Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.76156" lon="-146.2138">
+        <ns0:time>2025-04-23T12:22:10Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.77044" lon="-146.22598">
+        <ns0:time>2025-04-23T12:32:08Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.77937" lon="-146.23811">
+        <ns0:time>2025-04-23T12:42:11Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.78832" lon="-146.25059">
+        <ns0:time>2025-04-23T12:52:11Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.7925" lon="-146.2564">
+        <ns0:time>2025-04-23T12:57:23Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.79752" lon="-146.26326">
+        <ns0:time>2025-04-23T13:02:15Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.80687" lon="-146.27584">
+        <ns0:time>2025-04-23T13:12:16Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.8163" lon="-146.28837">
+        <ns0:time>2025-04-23T13:22:17Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.82542" lon="-146.3006">
+        <ns0:time>2025-04-23T13:32:17Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.83459" lon="-146.31262">
+        <ns0:time>2025-04-23T13:42:22Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.84349" lon="-146.32462">
+        <ns0:time>2025-04-23T13:52:22Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.84739" lon="-146.32983">
+        <ns0:time>2025-04-23T13:57:25Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.85222" lon="-146.33645">
+        <ns0:time>2025-04-23T14:02:24Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.86122" lon="-146.34838">
+        <ns0:time>2025-04-23T14:12:26Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.86991" lon="-146.36037">
+        <ns0:time>2025-04-23T14:22:26Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.87875" lon="-146.37267">
+        <ns0:time>2025-04-23T14:32:28Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.88746" lon="-146.38501">
+        <ns0:time>2025-04-23T14:42:31Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.8962" lon="-146.39769">
+        <ns0:time>2025-04-23T14:52:31Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.89989" lon="-146.40305">
+        <ns0:time>2025-04-23T14:57:36Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.90492" lon="-146.41055">
+        <ns0:time>2025-04-23T15:02:33Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.91388" lon="-146.42362">
+        <ns0:time>2025-04-23T15:12:36Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.92249" lon="-146.43643">
+        <ns0:time>2025-04-23T15:22:36Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.93111" lon="-146.44908">
+        <ns0:time>2025-04-23T15:32:38Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.93976" lon="-146.4616">
+        <ns0:time>2025-04-23T15:42:39Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.94837" lon="-146.4741">
+        <ns0:time>2025-04-23T15:52:40Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.95186" lon="-146.47934">
+        <ns0:time>2025-04-23T15:57:06Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.95671" lon="-146.48667">
+        <ns0:time>2025-04-23T16:02:42Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.96492" lon="-146.4991">
+        <ns0:time>2025-04-23T16:12:44Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.97321" lon="-146.51135">
+        <ns0:time>2025-04-23T16:22:46Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.98167" lon="-146.52344">
+        <ns0:time>2025-04-23T16:32:47Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.9902" lon="-146.53553">
+        <ns0:time>2025-04-23T16:42:45Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-13.99893" lon="-146.54778">
+        <ns0:time>2025-04-23T16:52:50Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.00239" lon="-146.55263">
+        <ns0:time>2025-04-23T16:57:10Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.00773" lon="-146.55983">
+        <ns0:time>2025-04-23T17:02:51Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.01675" lon="-146.57197">
+        <ns0:time>2025-04-23T17:12:53Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.02599" lon="-146.5841">
+        <ns0:time>2025-04-23T17:22:53Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.03513" lon="-146.5963">
+        <ns0:time>2025-04-23T17:32:56Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.04436" lon="-146.60831">
+        <ns0:time>2025-04-23T17:42:58Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.05366" lon="-146.62019">
+        <ns0:time>2025-04-23T17:52:59Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.05724" lon="-146.62473">
+        <ns0:time>2025-04-23T17:57:10Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.06292" lon="-146.63195">
+        <ns0:time>2025-04-23T18:03:02Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.07222" lon="-146.64377">
+        <ns0:time>2025-04-23T18:13:04Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.08134" lon="-146.65565">
+        <ns0:time>2025-04-23T18:23:04Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.09032" lon="-146.66756">
+        <ns0:time>2025-04-23T18:33:08Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.09928" lon="-146.67939">
+        <ns0:time>2025-04-23T18:43:08Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.10823" lon="-146.69116">
+        <ns0:time>2025-04-23T18:53:10Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.11155" lon="-146.69554">
+        <ns0:time>2025-04-23T18:57:46Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.11733" lon="-146.70294">
+        <ns0:time>2025-04-23T19:03:11Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.12602" lon="-146.715">
+        <ns0:time>2025-04-23T19:13:13Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.13198" lon="-146.72363">
+        <ns0:time>2025-04-23T19:23:16Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.13527" lon="-146.72881">
+        <ns0:time>2025-04-23T19:33:18Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.1415" lon="-146.73733">
+        <ns0:time>2025-04-23T19:43:20Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.14774" lon="-146.7459">
+        <ns0:time>2025-04-23T19:53:22Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.14993" lon="-146.74888">
+        <ns0:time>2025-04-23T19:57:24Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.15387" lon="-146.75431">
+        <ns0:time>2025-04-23T20:03:23Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.16043" lon="-146.76337">
+        <ns0:time>2025-04-23T20:13:24Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.16729" lon="-146.77317">
+        <ns0:time>2025-04-23T20:23:25Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.17541" lon="-146.78123">
+        <ns0:time>2025-04-23T20:33:26Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.18773" lon="-146.78977">
+        <ns0:time>2025-04-23T20:43:28Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.19823" lon="-146.79887">
+        <ns0:time>2025-04-23T20:53:30Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.2017" lon="-146.80181">
+        <ns0:time>2025-04-23T20:57:30Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.20814" lon="-146.80733">
+        <ns0:time>2025-04-23T21:03:32Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.2145" lon="-146.81458">
+        <ns0:time>2025-04-23T21:13:33Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.22031" lon="-146.82165">
+        <ns0:time>2025-04-23T21:23:35Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.22556" lon="-146.82821">
+        <ns0:time>2025-04-23T21:33:35Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.23061" lon="-146.83447">
+        <ns0:time>2025-04-23T21:43:38Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.23546" lon="-146.84042">
+        <ns0:time>2025-04-23T21:53:38Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.23684" lon="-146.84226">
+        <ns0:time>2025-04-23T21:57:12Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.23993" lon="-146.84625">
+        <ns0:time>2025-04-23T22:03:41Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.24457" lon="-146.85211">
+        <ns0:time>2025-04-23T22:13:42Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.24982" lon="-146.85861">
+        <ns0:time>2025-04-23T22:23:45Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.25478" lon="-146.86465">
+        <ns0:time>2025-04-23T22:33:46Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.26003" lon="-146.87087">
+        <ns0:time>2025-04-23T22:43:47Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.26557" lon="-146.87769">
+        <ns0:time>2025-04-23T22:53:48Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.2672" lon="-146.87966">
+        <ns0:time>2025-04-23T22:57:29Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.27099" lon="-146.8842">
+        <ns0:time>2025-04-23T23:03:50Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.27645" lon="-146.89082">
+        <ns0:time>2025-04-23T23:13:50Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.28219" lon="-146.89736">
+        <ns0:time>2025-04-23T23:23:55Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.28817" lon="-146.90391">
+        <ns0:time>2025-04-23T23:33:53Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.29373" lon="-146.90985">
+        <ns0:time>2025-04-23T23:43:57Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.29896" lon="-146.91535">
+        <ns0:time>2025-04-23T23:53:57Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.30045" lon="-146.91702">
+        <ns0:time>2025-04-23T23:57:34Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.302" lon="-146.91856">
+        <ns0:time>2025-04-24T00:00:12Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.30704" lon="-146.92401">
+        <ns0:time>2025-04-24T00:10:13Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.3118" lon="-146.92899">
+        <ns0:time>2025-04-24T00:20:15Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.31674" lon="-146.93365">
+        <ns0:time>2025-04-24T00:30:15Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.32132" lon="-146.93781">
+        <ns0:time>2025-04-24T00:40:18Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.32596" lon="-146.94208">
+        <ns0:time>2025-04-24T00:50:18Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.33038" lon="-146.94629">
+        <ns0:time>2025-04-24T01:00:18Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.33478" lon="-146.95055">
+        <ns0:time>2025-04-24T01:10:22Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.33892" lon="-146.95472">
+        <ns0:time>2025-04-24T01:20:24Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.34278" lon="-146.95889">
+        <ns0:time>2025-04-24T01:30:26Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.34674" lon="-146.9632">
+        <ns0:time>2025-04-24T01:40:27Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.35016" lon="-146.96676">
+        <ns0:time>2025-04-24T01:50:27Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.35256" lon="-146.96936">
+        <ns0:time>2025-04-24T01:57:42Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.35392" lon="-146.97075">
+        <ns0:time>2025-04-24T02:00:30Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.35727" lon="-146.97413">
+        <ns0:time>2025-04-24T02:10:33Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.36112" lon="-146.97795">
+        <ns0:time>2025-04-24T02:20:34Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.36469" lon="-146.98124">
+        <ns0:time>2025-04-24T02:30:35Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.36814" lon="-146.98478">
+        <ns0:time>2025-04-24T02:40:37Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.37095" lon="-146.9876">
+        <ns0:time>2025-04-24T02:50:38Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.37421" lon="-146.99071">
+        <ns0:time>2025-04-24T03:00:41Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.37786" lon="-146.99417">
+        <ns0:time>2025-04-24T03:10:42Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.38096" lon="-146.99728">
+        <ns0:time>2025-04-24T03:20:43Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.38459" lon="-147.00083">
+        <ns0:time>2025-04-24T03:30:45Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.388" lon="-147.00448">
+        <ns0:time>2025-04-24T03:40:47Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.39114" lon="-147.00792">
+        <ns0:time>2025-04-24T03:50:48Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.39443" lon="-147.01179">
+        <ns0:time>2025-04-24T04:00:49Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.39788" lon="-147.01531">
+        <ns0:time>2025-04-24T04:10:52Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.40185" lon="-147.01842">
+        <ns0:time>2025-04-24T04:20:53Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.40556" lon="-147.02149">
+        <ns0:time>2025-04-24T04:30:54Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.40939" lon="-147.02469">
+        <ns0:time>2025-04-24T04:40:56Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.41354" lon="-147.02824">
+        <ns0:time>2025-04-24T04:50:57Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.41839" lon="-147.03217">
+        <ns0:time>2025-04-24T05:00:59Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.42337" lon="-147.03607">
+        <ns0:time>2025-04-24T05:11:01Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.42818" lon="-147.04006">
+        <ns0:time>2025-04-24T05:21:03Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.43447" lon="-147.04527">
+        <ns0:time>2025-04-24T05:31:04Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.41647" lon="-147.03066">
+        <ns0:time>2025-04-24T05:36:28Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.44187" lon="-147.05146">
+        <ns0:time>2025-04-24T05:41:00Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.44895" lon="-147.05766">
+        <ns0:time>2025-04-24T05:51:08Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.45256" lon="-147.06074">
+        <ns0:time>2025-04-24T05:57:33Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.4553" lon="-147.06316">
+        <ns0:time>2025-04-24T06:01:09Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.46069" lon="-147.06768">
+        <ns0:time>2025-04-24T06:11:10Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.46564" lon="-147.07173">
+        <ns0:time>2025-04-24T06:21:12Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.47088" lon="-147.07598">
+        <ns0:time>2025-04-24T06:31:12Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.47609" lon="-147.08021">
+        <ns0:time>2025-04-24T06:41:14Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.48115" lon="-147.0843">
+        <ns0:time>2025-04-24T06:51:17Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.48367" lon="-147.08644">
+        <ns0:time>2025-04-24T06:57:14Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.48574" lon="-147.08809">
+        <ns0:time>2025-04-24T07:01:17Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.49026" lon="-147.09192">
+        <ns0:time>2025-04-24T07:11:19Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.49528" lon="-147.09613">
+        <ns0:time>2025-04-24T07:21:22Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.50022" lon="-147.10029">
+        <ns0:time>2025-04-24T07:31:23Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.50523" lon="-147.10439">
+        <ns0:time>2025-04-24T07:41:24Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.50987" lon="-147.10808">
+        <ns0:time>2025-04-24T07:51:25Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.51606" lon="-147.11309">
+        <ns0:time>2025-04-24T08:01:27Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.52216" lon="-147.11806">
+        <ns0:time>2025-04-24T08:11:29Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.52713" lon="-147.12221">
+        <ns0:time>2025-04-24T08:21:28Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.53008" lon="-147.1247">
+        <ns0:time>2025-04-24T08:31:31Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.53314" lon="-147.12724">
+        <ns0:time>2025-04-24T08:41:33Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.5365" lon="-147.12993">
+        <ns0:time>2025-04-24T08:51:34Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.5415" lon="-147.13385">
+        <ns0:time>2025-04-24T09:01:35Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.54573" lon="-147.13738">
+        <ns0:time>2025-04-24T09:11:38Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.55339" lon="-147.14691">
+        <ns0:time>2025-04-24T09:21:39Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.56175" lon="-147.15817">
+        <ns0:time>2025-04-24T09:31:40Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.57018" lon="-147.16953">
+        <ns0:time>2025-04-24T09:41:39Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.57844" lon="-147.18067">
+        <ns0:time>2025-04-24T09:51:43Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.5863" lon="-147.19261">
+        <ns0:time>2025-04-24T10:01:45Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.59413" lon="-147.20493">
+        <ns0:time>2025-04-24T10:11:48Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.60233" lon="-147.21758">
+        <ns0:time>2025-04-24T10:21:48Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.61075" lon="-147.23048">
+        <ns0:time>2025-04-24T10:31:50Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.6192" lon="-147.24366">
+        <ns0:time>2025-04-24T10:41:52Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.62767" lon="-147.2566">
+        <ns0:time>2025-04-24T10:51:54Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.63623" lon="-147.2695">
+        <ns0:time>2025-04-24T11:01:56Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.64471" lon="-147.2823">
+        <ns0:time>2025-04-24T11:11:58Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.65305" lon="-147.29509">
+        <ns0:time>2025-04-24T11:21:59Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.6611" lon="-147.3077">
+        <ns0:time>2025-04-24T11:32:00Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.66907" lon="-147.32022">
+        <ns0:time>2025-04-24T11:42:03Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.6769" lon="-147.33284">
+        <ns0:time>2025-04-24T11:52:03Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.6806" lon="-147.33852">
+        <ns0:time>2025-04-24T12:00:01Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.68466" lon="-147.3449">
+        <ns0:time>2025-04-24T12:02:05Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.69247" lon="-147.35723">
+        <ns0:time>2025-04-24T12:12:06Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.70048" lon="-147.36918">
+        <ns0:time>2025-04-24T12:22:09Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.7083" lon="-147.38077">
+        <ns0:time>2025-04-24T12:32:09Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.71613" lon="-147.39268">
+        <ns0:time>2025-04-24T12:42:11Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.72401" lon="-147.40472">
+        <ns0:time>2025-04-24T12:52:12Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.72766" lon="-147.41031">
+        <ns0:time>2025-04-24T12:57:31Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.73212" lon="-147.41684">
+        <ns0:time>2025-04-24T13:02:13Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.74035" lon="-147.42895">
+        <ns0:time>2025-04-24T13:12:13Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.7486" lon="-147.44095">
+        <ns0:time>2025-04-24T13:22:15Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.75684" lon="-147.45278">
+        <ns0:time>2025-04-24T13:32:17Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.765" lon="-147.4649">
+        <ns0:time>2025-04-24T13:42:18Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.77337" lon="-147.47726">
+        <ns0:time>2025-04-24T13:52:20Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.7771" lon="-147.48278">
+        <ns0:time>2025-04-24T13:57:35Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.78179" lon="-147.4897">
+        <ns0:time>2025-04-24T14:02:23Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.79017" lon="-147.50212">
+        <ns0:time>2025-04-24T14:12:23Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.79864" lon="-147.51474">
+        <ns0:time>2025-04-24T14:22:25Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.80713" lon="-147.52765">
+        <ns0:time>2025-04-24T14:32:27Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.81578" lon="-147.54083">
+        <ns0:time>2025-04-24T14:42:28Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.82431" lon="-147.55391">
+        <ns0:time>2025-04-24T14:52:28Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.82802" lon="-147.55956">
+        <ns0:time>2025-04-24T14:57:31Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.83281" lon="-147.56676">
+        <ns0:time>2025-04-24T15:02:32Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.84082" lon="-147.57882">
+        <ns0:time>2025-04-24T15:12:33Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.84845" lon="-147.59053">
+        <ns0:time>2025-04-24T15:22:35Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.85599" lon="-147.60169">
+        <ns0:time>2025-04-24T15:32:35Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.86339" lon="-147.61298">
+        <ns0:time>2025-04-24T15:42:38Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.87054" lon="-147.62336">
+        <ns0:time>2025-04-24T15:52:40Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.87354" lon="-147.62764">
+        <ns0:time>2025-04-24T15:57:24Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.87763" lon="-147.63369">
+        <ns0:time>2025-04-24T16:02:41Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.88397" lon="-147.64433">
+        <ns0:time>2025-04-24T16:12:41Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.89003" lon="-147.65517">
+        <ns0:time>2025-04-24T16:22:43Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.89605" lon="-147.66624">
+        <ns0:time>2025-04-24T16:32:44Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.9014" lon="-147.67616">
+        <ns0:time>2025-04-24T16:42:46Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.90702" lon="-147.68672">
+        <ns0:time>2025-04-24T16:52:48Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.9126" lon="-147.69733">
+        <ns0:time>2025-04-24T17:02:48Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.91823" lon="-147.70788">
+        <ns0:time>2025-04-24T17:12:49Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.92676" lon="-147.71393">
+        <ns0:time>2025-04-24T17:22:51Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.9178" lon="-147.71355">
+        <ns0:time>2025-04-24T17:32:53Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.90974" lon="-147.70944">
+        <ns0:time>2025-04-24T17:42:54Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.90219" lon="-147.70371">
+        <ns0:time>2025-04-24T17:52:56Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.89513" lon="-147.69787">
+        <ns0:time>2025-04-24T18:02:55Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.88659" lon="-147.69259">
+        <ns0:time>2025-04-24T18:12:57Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.88294" lon="-147.68386">
+        <ns0:time>2025-04-24T18:23:00Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.88399" lon="-147.67727">
+        <ns0:time>2025-04-24T18:33:01Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.88641" lon="-147.67925">
+        <ns0:time>2025-04-24T18:43:01Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.89012" lon="-147.68206">
+        <ns0:time>2025-04-24T18:53:05Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.9009" lon="-147.68932">
+        <ns0:time>2025-04-24T19:03:06Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.91233" lon="-147.69728">
+        <ns0:time>2025-04-24T19:13:07Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.92331" lon="-147.70786">
+        <ns0:time>2025-04-24T19:23:07Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.93651" lon="-147.71234">
+        <ns0:time>2025-04-24T19:33:10Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.94791" lon="-147.7078">
+        <ns0:time>2025-04-24T19:43:12Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.95643" lon="-147.69591">
+        <ns0:time>2025-04-24T19:53:12Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.96332" lon="-147.68085">
+        <ns0:time>2025-04-24T20:03:15Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.96904" lon="-147.66514">
+        <ns0:time>2025-04-24T20:13:16Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.97353" lon="-147.64916">
+        <ns0:time>2025-04-24T20:23:16Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.9703" lon="-147.6384">
+        <ns0:time>2025-04-24T20:33:18Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.97021" lon="-147.63804">
+        <ns0:time>2025-04-24T20:43:18Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.95978" lon="-147.69062">
+        <ns0:time>2025-04-24T20:45:28Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.97011" lon="-147.63817">
+        <ns0:time>2025-04-24T20:53:22Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.97007" lon="-147.63813">
+        <ns0:time>2025-04-24T20:57:28Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.97003" lon="-147.63827">
+        <ns0:time>2025-04-24T21:03:23Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.97008" lon="-147.63834">
+        <ns0:time>2025-04-24T21:57:38Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.97012" lon="-147.63825">
+        <ns0:time>2025-04-24T22:57:22Z</ns0:time>
+      </ns0:trkpt>
+      <ns0:trkpt lat="-14.97012" lon="-147.63816">
+        <ns0:time>2025-04-24T23:38:35Z</ns0:time>
+      </ns0:trkpt>
+    </ns0:trkseg>
+  </ns0:trk>
+</ns0:gpx>

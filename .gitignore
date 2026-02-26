@@ -1,0 +1,19 @@
+# Cache and local data
+.ecmwf_cache/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Large media (keep repo small)
+*.mov
+*.mp4
+
+# Editor / IDE
+.Trash/

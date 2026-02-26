@@ -1,0 +1,8 @@
+# For ecmwf_weather_server.py (ECMWF wind/gusts/waves overlay)
+flask>=2.0
+ecmwf-opendata>=0.3
+xarray>=0.19
+cfgrib>=0.9
+numpy>=1.20
+matplotlib>=3.3
+# cfgrib needs eccodes: install with conda (conda install -c conda-forge eccodes) or system package (e.g. brew install eccodes)

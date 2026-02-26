@@ -1,0 +1,9 @@
+# Waypoints: label, latitude (DDM N/S), longitude (DDM E/W)
+# Format: label,lat,lon  e.g. Name,20 44.617' N,105 22.166' W
+Banderas Bay,20 44.617' N,105 22.166' W
+Nuku Hiva,8 55.271' S,140 6.115' W
+Sicorro Island,18 32.256' N, 110 58.042'W
+Point to 10N 120W, 18 25.646' N, 112 21.744' W
+Probe Where to Cross ITCZ, 11 53.637' N, 122 29.181' W
+Due South Across Equator,3 4.885' N, 127 27.932' W
+SE Trades into Nuku Hiva,3 45.127' S, 128 8.229' W

@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keeldragger Sail Route Animator</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --panel: #1e293b;
+      --border: #334155;
+      --accent: #38bdf8;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "DM Sans", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      flex-shrink: 0;
+      padding: 0.75rem 1rem;
+      background: var(--panel);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.25rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    label {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+    select, button, .file-wrap {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.4rem 0.75rem;
+      border-radius: 6px;
+      font-size: 0.875rem;
+      cursor: pointer;
+    }
+    select:hover, button:hover { border-color: var(--accent); }
+    button.primary {
+      background: var(--accent);
+      color: var(--bg);
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    button:disabled { opacity: 0.5; cursor: not-allowed; }
+    .file-wrap {
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .file-wrap input[type="file"] { display: none; }
+    .map-wrapper {
+      flex: 1;
+      min-height: 0;
+      position: relative;
+      background: #1e3a5f;
+    }
+    #map {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      width: 100%;
+      height: 100%;
+      background: #1e3a5f;
+    }
+    .leaflet-container {
+      background: var(--bg);
+      font-family: inherit;
+    }
+    .speed-value { min-width: 3rem; color: var(--accent); }
+    .provider-option { margin-right: 0.75rem; }
+    .provider-option input { margin-right: 0.25rem; }
+    .status {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-left: auto;
+    }
+    .position-block {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-end;
+      margin-left: 0.5rem;
+      white-space: nowrap;
+    }
+    .position-ddm {
+      font-size: 0.8rem;
+      font-family: ui-monospace, monospace;
+      color: var(--accent);
+    }
+    .position-utc {
+      font-size: 0.7rem;
+      font-family: ui-monospace, monospace;
+      color: var(--muted);
+    }
+    .track-slider-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      min-width: 120px;
+    }
+    .track-slider-wrap input[type="range"] {
+      flex: 1;
+      min-width: 80px;
+      height: 6px;
+      background: var(--border);
+      border-radius: 3px;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+    .track-slider-wrap input[type="range"]:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+    .google-key-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .google-key-wrap input {
+      width: 200px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.35rem 0.5rem;
+      border-radius: 4px;
+      font-size: 0.8rem;
+    }
+    .gpx-url-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+    .gpx-url-wrap input {
+      width: 220px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.35rem 0.5rem;
+      border-radius: 4px;
+      font-size: 0.8rem;
+    }
+    .gpx-url-wrap input::placeholder { color: var(--muted); }
+    .waypoint-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: #0f172a;
+      background: rgba(255,255,255,0.95);
+      padding: 4px 8px;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+      overflow: visible;
+      display: inline-block;
+      line-height: 1.3;
+    }
+    .waypoint-label .waypoint-name {
+      white-space: nowrap;
+      display: block;
+    }
+    .waypoint-label .waypoint-ddm {
+      display: block;
+      font-size: 10px;
+      font-weight: normal;
+      color: #475569;
+      margin-top: 2px;
+      white-space: nowrap;
+    }
+    .leaflet-waypoint-marker {
+      background: none;
+      border: none;
+      overflow: visible !important;
+    }
+    .leaflet-waypoint-marker .waypoint-label {
+      max-width: none;
+    }
+    .boat-marker img { display: block; vertical-align: middle; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 id="appTitle" title="Keeldragger Sail Route Animator">Keeldragger Sail Route Animator</h1>
+    <div class="controls">
+      <div class="file-wrap" title="Open a GPX track file">
+        <span>Open GPX</span>
+        <input type="file" id="gpxFile" accept=".gpx,.xml">
+      </div>
+      <div id="gpxUrlWrap" class="gpx-url-wrap" style="display:none" title="Load track from a URL (when hosted on a web server)">
+        <input type="url" id="gpxUrlInput" placeholder="GPX URL (e.g. https://…/track.gpx)">
+        <button type="button" id="gpxUrlLoadBtn">Load from URL</button>
+      </div>
+      <div class="file-wrap" title="Open a waypoints file (.wpt or .gpx)">
+        <span>Waypoints</span>
+        <input type="file" id="waypointsFile" accept=".wpt,.gpx,.xml">
+      </div>
+      <label class="provider-option"><input type="radio" name="provider" value="openseamap" checked> OpenSeaMap</label>
+      <label class="provider-option"><input type="radio" name="provider" value="google"> Google Maps</label>
+      <div id="googleKeyWrap" class="google-key-wrap" style="display:none">
+        <input type="password" id="googleApiKey" placeholder="Google Maps API key">
+      </div>
+      <label>Speed <select id="speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="5">5×</option><option value="10">10×</option><option value="30">30×</option></select></label>
+      <div class="track-slider-wrap" title="Scrub along track">
+        <input type="range" id="trackSlider" min="0" max="0" value="0" disabled>
+      </div>
+      <label>Weather <select id="weatherLayer" title="Radar: RainViewer. Wind/Gusts/Waves: ECMWF (run ecmwf_weather_server.py)">
+        <option value="off">Off</option>
+        <option value="radar">Radar</option>
+        <option value="wind">Wind</option>
+        <option value="gusts">Gusts</option>
+        <option value="waves">Waves</option>
+      </select></label>
+      <button type="button" id="playBtn" class="primary" disabled>Play</button>
+      <button type="button" id="resetBtn" disabled>Reset</button>
+    </div>
+    <span class="status" id="status">Load a GPX file to start.</span>
+    <span class="position-block">
+      <span class="position-ddm" id="positionDDM"></span>
+      <span class="position-utc" id="positionUTC"></span>
+      <span class="position-utc" id="positionPST"></span>
+    </span>
+  </header>
+  <div class="map-wrapper">
+    <div id="map"></div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script>
+(function () {
+  'use strict';
+
+  const SPEED_MULTIPLIERS = { 0.5: 0.5, 1: 1, 2: 2, 5: 5, 10: 10, 30: 30 };
+  let points = [];
+  let currentIndex = 0;
+  let animationId = null;
+  let lastTick = 0;
+  let provider = 'openseamap';
+  let leafletMap = null;
+  let googleMap = null;
+  let routeLine = null;
+  let boatMarker = null;
+  let boatIconNormal = null;
+  let boatIconNukuHiva = null;
+  let googlePolyline = null;
+  let googleBoatMarker = null;
+  let useGoogle = false;
+  let googleScriptLoaded = false;
+  let waypoints = [];
+  let leafletWaypointLayer = null;
+  let googleWaypointMarkers = [];
+  let weatherLayer = 'off';
+  let leafletWeatherLayer = null;
+  let googleWeatherOverlay = null;
+  let rainviewerTileBase = null;
+  let leafletEcmwfOverlay = null;
+  let googleEcmwfOverlay = null;
+  const ECMWF_SERVER = 'http://localhost:5050';
+  const ECMWF_GLOBAL_BOUNDS = [[-90, -180], [90, 180]];
+
+  const NUKU_HIVA = { lat: -8.92118, lng: -140.10192 };
+  const EASTER_EGG_RADIUS_MILES = 20;
+  let easterEggEnabled = false;
+
+  function haversineMiles(lat1, lon1, lat2, lon2) {
+    const R = 3958.8;
+    const dLat = (lat2 - lat1) * Math.PI / 180;
+    const dLon = (lon2 - lon1) * Math.PI / 180;
+    const a = Math.sin(dLat / 2) ** 2 + Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) * Math.sin(dLon / 2) ** 2;
+    return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+  }
+
+  // Rage-comic / OMG-face style "guy freaking out" meme (self-contained, no external URLs)
+  var easterEggSvg = 'data:image/svg+xml,' + encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">' +
+    '<ellipse cx="100" cy="110" rx="70" ry="75" fill="#fff8e7" stroke="#000" stroke-width="3"/>' +
+    '<ellipse cx="70" cy="95" rx="22" ry="28" fill="#fff" stroke="#000" stroke-width="3"/>' +
+    '<circle cx="70" cy="98" r="10" fill="#000"/>' +
+    '<ellipse cx="130" cy="95" rx="22" ry="28" fill="#fff" stroke="#000" stroke-width="3"/>' +
+    '<circle cx="130" cy="98" r="10" fill="#000"/>' +
+    '<ellipse cx="100" cy="145" rx="28" ry="22" fill="none" stroke="#000" stroke-width="3"/>' +
+    '<path d="M55 65 L75 55 M145 65 L125 55" stroke="#000" stroke-width="4" stroke-linecap="round"/>' +
+    '<ellipse cx="45" cy="70" rx="8" ry="14" fill="#38bdf8" opacity="0.9"/>' +
+    '<ellipse cx="155" cy="70" rx="8" ry="14" fill="#38bdf8" opacity="0.9"/>' +
+    '</svg>'
+  );
+
+  const isLocal = window.location.protocol === 'file:' ||
+    /^localhost$/i.test(window.location.hostname) ||
+    window.location.hostname === '127.0.0.1';
+
+  const mapEl = document.getElementById('map');
+  const gpxFile = document.getElementById('gpxFile');
+  const gpxUrlWrap = document.getElementById('gpxUrlWrap');
+  const gpxUrlInput = document.getElementById('gpxUrlInput');
+  const gpxUrlLoadBtn = document.getElementById('gpxUrlLoadBtn');
+  const waypointsFileInput = document.getElementById('waypointsFile');
+  const speedSelect = document.getElementById('speed');
+  const playBtn = document.getElementById('playBtn');
+  const resetBtn = document.getElementById('resetBtn');
+  const statusEl = document.getElementById('status');
+  const positionDDMEl = document.getElementById('positionDDM');
+  const positionUTCEl = document.getElementById('positionUTC');
+  const positionPSTEl = document.getElementById('positionPST');
+  const trackSlider = document.getElementById('trackSlider');
+  const weatherLayerSelect = document.getElementById('weatherLayer');
+  const providerRadios = document.querySelectorAll('input[name="provider"]');
+  const googleKeyWrap = document.getElementById('googleKeyWrap');
+  const googleApiKeyInput = document.getElementById('googleApiKey');
+
+  function setStatus(msg) { statusEl.textContent = msg; }
+
+  function applyLoadedPoints(parsedPoints) {
+    points = parsedPoints;
+    if (points.length === 0) {
+      setStatus('No track points found in GPX.');
+      playBtn.disabled = true;
+      resetBtn.disabled = true;
+      return;
+    }
+    currentIndex = 0;
+    setStatus('Loaded ' + points.length + ' points. Choose map and press Play.');
+    playBtn.disabled = false;
+    resetBtn.disabled = false;
+    updateSliderFromIndex();
+    updatePositionDDM();
+    showMap();
+  }
+
+  function decimalToDDM(deg, isLat) {
+    const abs = Math.abs(deg);
+    const d = Math.floor(abs);
+    const m = (abs - d) * 60;
+    const dir = isLat ? (deg >= 0 ? 'N' : 'S') : (deg >= 0 ? 'E' : 'W');
+    return d + ' ' + m.toFixed(3) + "' " + dir;
+  }
+
+  function formatUTC(ms) {
+    if (ms == null || isNaN(ms)) return '';
+    var d = new Date(ms);
+    var y = d.getUTCFullYear();
+    var mo = String(d.getUTCMonth() + 1).padStart(2, '0');
+    var day = String(d.getUTCDate()).padStart(2, '0');
+    var h = String(d.getUTCHours()).padStart(2, '0');
+    var m = String(d.getUTCMinutes()).padStart(2, '0');
+    var s = String(d.getUTCSeconds()).padStart(2, '0');
+    return y + '-' + mo + '-' + day + ' ' + h + ':' + m + ':' + s + ' UTC';
+  }
+
+  var pacificFormatter = null;
+  function formatPacific(ms) {
+    if (ms == null || isNaN(ms)) return '';
+    if (!pacificFormatter) {
+      try {
+        pacificFormatter = new Intl.DateTimeFormat('en-CA', {
+          timeZone: 'America/Los_Angeles',
+          year: 'numeric',
+          month: '2-digit',
+          day: '2-digit',
+          hour: '2-digit',
+          minute: '2-digit',
+          second: '2-digit',
+          hour12: false,
+          timeZoneName: 'short'
+        });
+      } catch (e) {
+        pacificFormatter = false;
+      }
+    }
+    if (!pacificFormatter) return '';
+    return pacificFormatter.format(new Date(ms)).replace(', ', ' ');
+  }
+
+  function updatePositionDDM() {
+    if (!positionDDMEl) return;
+    if (points.length === 0) {
+      positionDDMEl.textContent = '';
+      if (positionUTCEl) positionUTCEl.textContent = '';
+      if (positionPSTEl) positionPSTEl.textContent = '';
+      return;
+    }
+    const p = points[currentIndex];
+    positionDDMEl.textContent = decimalToDDM(p.lat, true) + ', ' + decimalToDDM(p.lng, false);
+    if (positionUTCEl) positionUTCEl.textContent = formatUTC(p.time);
+    if (positionPSTEl) positionPSTEl.textContent = formatPacific(p.time);
+  }
+
+  function updateSliderFromIndex() {
+    if (!trackSlider) return;
+    if (points.length === 0) {
+      trackSlider.min = 0;
+      trackSlider.max = 0;
+      trackSlider.value = 0;
+      trackSlider.disabled = true;
+      return;
+    }
+    trackSlider.min = 0;
+    trackSlider.max = Math.max(0, points.length - 1);
+    trackSlider.value = currentIndex;
+    trackSlider.disabled = false;
+  }
+
+  function parseGPX(xmlText) {
+    const parser = new DOMParser();
+    const doc = parser.parseFromString(xmlText, 'text/xml');
+    const pts = [];
+    const all = doc.getElementsByTagName('*');
+    const trkpts = Array.from(all).filter(el => el.localName === 'trkpt');
+    trkpts.forEach(trkpt => {
+      const lat = parseFloat(trkpt.getAttribute('lat'));
+      const lon = parseFloat(trkpt.getAttribute('lon'));
+      if (isNaN(lat) || isNaN(lon)) return;
+      const timeEl = Array.from(trkpt.childNodes).find(n => n.nodeType === 1 && n.localName === 'time');
+      const time = timeEl && timeEl.textContent ? new Date(timeEl.textContent.trim()).getTime() : null;
+      pts.push({ lat, lng: lon, time });
+    });
+    if (pts.length === 0) {
+      const wpts = Array.from(all).filter(el => el.localName === 'wpt');
+      wpts.forEach(wpt => {
+        const lat = parseFloat(wpt.getAttribute('lat'));
+        const lon = parseFloat(wpt.getAttribute('lon'));
+        if (!isNaN(lat) && !isNaN(lon)) pts.push({ lat, lng: lon, time: null });
+      });
+    }
+    return pts;
+  }
+
+  function parseDDM(str) {
+    const m = str.trim().match(/^\s*(\d+)\s+(\d+(?:\.\d+)?)\s*['′]?\s*([NSEW])\s*$/i);
+    if (!m) return null;
+    let val = parseInt(m[1], 10) + parseFloat(m[2]) / 60;
+    if (m[3].toUpperCase() === 'S' || m[3].toUpperCase() === 'W') val = -val;
+    return val;
+  }
+
+  function parseWaypointsFile(text, filename) {
+    const out = [];
+    const lower = (filename || '').toLowerCase();
+    if (lower.endsWith('.gpx') || lower.endsWith('.xml')) {
+      const parser = new DOMParser();
+      const doc = parser.parseFromString(text, 'text/xml');
+      const all = doc.getElementsByTagName('*');
+      const wpts = Array.from(all).filter(el => el.localName === 'wpt');
+      wpts.forEach(wpt => {
+        const lat = parseFloat(wpt.getAttribute('lat'));
+        const lon = parseFloat(wpt.getAttribute('lon'));
+        if (isNaN(lat) || isNaN(lon)) return;
+        const nameEl = Array.from(wpt.childNodes).find(n => n.nodeType === 1 && n.localName === 'name');
+        const label = (nameEl && nameEl.textContent && nameEl.textContent.trim()) || 'Waypoint';
+        out.push({ lat, lng: lon, label });
+      });
+      return out;
+    }
+    const lines = text.split(/\r?\n/);
+    for (const line of lines) {
+      const t = line.trim();
+      if (!t || t.startsWith('#')) continue;
+      const parts = t.split(',').map(s => s.trim());
+      if (parts.length < 3) continue;
+      const label = parts[0];
+      const lat = parseDDM(parts[1]);
+      const lon = parseDDM(parts[2]);
+      if (lat !== null && lon !== null) out.push({ lat, lng: lon, label });
+    }
+    return out;
+  }
+
+  function addGraticuleToLeaflet(map) {
+    const gridStyle = { color: 'rgba(148,163,184,0.5)', weight: 1, opacity: 0.6 };
+    const equatorStyle = { color: 'rgba(148,163,184,0.85)', weight: 2, opacity: 0.9 };
+    for (let lat = -80; lat <= 80; lat += 10) {
+      const style = lat === 0 ? equatorStyle : gridStyle;
+      L.polyline([[lat, -180], [lat, 180]], style).addTo(map);
+    }
+    for (let lng = -180; lng < 180; lng += 10) {
+      L.polyline([[-90, lng], [90, lng]], gridStyle).addTo(map);
+    }
+  }
+
+  function addGraticuleToGoogle(map) {
+    const gridStyle = { strokeColor: '#94a3b8', strokeOpacity: 0.6, strokeWeight: 1 };
+    const equatorStyle = { strokeColor: '#94a3b8', strokeOpacity: 0.9, strokeWeight: 2 };
+    for (let lat = -80; lat <= 80; lat += 10) {
+      const style = lat === 0 ? equatorStyle : gridStyle;
+      new google.maps.Polyline({ path: [{ lat: lat, lng: -180 }, { lat: lat, lng: 180 }], map, ...style });
+    }
+    for (let lng = -180; lng < 180; lng += 10) {
+      new google.maps.Polyline({ path: [{ lat: -90, lng }, { lat: 90, lng }], map, ...gridStyle });
+    }
+  }
+
+  function waypointDisplayHtml(w) {
+    const ddm = decimalToDDM(w.lat, true) + ', ' + decimalToDDM(w.lng, false);
+    return '<span class="waypoint-label"><span class="waypoint-name">' + escapeHtml(w.label) + '</span><span class="waypoint-ddm">' + escapeHtml(ddm) + '</span></span>';
+  }
+
+  function addWaypointsToLeaflet(map) {
+    if (leafletWaypointLayer) { map.removeLayer(leafletWaypointLayer); leafletWaypointLayer = null; }
+    if (waypoints.length === 0) return;
+    leafletWaypointLayer = L.layerGroup();
+    waypoints.forEach(w => {
+      const marker = L.marker([w.lat, w.lng], {
+        icon: L.divIcon({
+          className: 'leaflet-waypoint-marker',
+          html: waypointDisplayHtml(w),
+          iconSize: null,
+          iconAnchor: [0, 0]
+        })
+      });
+      leafletWaypointLayer.addLayer(marker);
+    });
+    leafletWaypointLayer.addTo(map);
+  }
+
+  function addWaypointsToGoogle(map) {
+    googleWaypointMarkers.forEach(m => m.setMap(null));
+    googleWaypointMarkers = [];
+    if (waypoints.length === 0 || !map) return;
+    waypoints.forEach(w => {
+      const marker = new google.maps.Marker({
+        position: { lat: w.lat, lng: w.lng },
+        map,
+        icon: { path: google.maps.SymbolPath.CIRCLE, scale: 6, fillColor: '#f59e0b', fillOpacity: 1, strokeColor: '#0f172a', strokeWeight: 1 },
+        zIndex: 50
+      });
+      googleWaypointMarkers.push(marker);
+      const labelDiv = document.createElement('div');
+      labelDiv.className = 'waypoint-label';
+      labelDiv.innerHTML = '<span class="waypoint-name">' + escapeHtml(w.label) + '</span><span class="waypoint-ddm">' + escapeHtml(decimalToDDM(w.lat, true) + ', ' + decimalToDDM(w.lng, false)) + '</span>';
+      labelDiv.style.position = 'absolute';
+      const overlay = new class extends google.maps.OverlayView {
+        constructor(pos, el) { super(); this.pos = pos; this.el = el; }
+        onAdd() { this.getPanes().overlayMouseTarget.appendChild(this.el); }
+        draw() {
+          const proj = this.getProjection();
+          if (!proj) return;
+          const point = proj.fromLatLngToDivPixel(this.pos);
+          if (point) { this.el.style.left = (point.x + 8) + 'px'; this.el.style.top = point.y + 'px'; }
+        }
+        onRemove() { if (this.el.parentNode) this.el.parentNode.removeChild(this.el); }
+      }(new google.maps.LatLng(w.lat, w.lng), labelDiv);
+      overlay.setMap(map);
+      googleWaypointMarkers.push(overlay);
+    });
+  }
+
+  function escapeHtml(s) {
+    const div = document.createElement('div');
+    div.textContent = s;
+    return div.innerHTML;
+  }
+
+  const RAINVIEWER_API = 'https://api.rainviewer.com/public/weather-maps.json';
+  const RAINVIEWER_HOST = 'https://tilecache.rainviewer.com';
+
+  function fetchRainViewerTileBase() {
+    return fetch(RAINVIEWER_API)
+      .then(r => r.json())
+      .then(data => {
+        const past = data.radar && data.radar.past;
+        if (!past || past.length === 0) return null;
+        const latest = past[past.length - 1];
+        return RAINVIEWER_HOST + latest.path + '/{z}/{x}/{y}/2/1_1.png';
+      })
+      .catch(() => null);
+  }
+
+  function addWeatherOverlayLeaflet(map) {
+    if (leafletWeatherLayer) { map.removeLayer(leafletWeatherLayer); leafletWeatherLayer = null; }
+    if (!rainviewerTileBase) return;
+    leafletWeatherLayer = L.tileLayer(rainviewerTileBase, {
+      attribution: '&copy; <a href="https://www.rainviewer.com">RainViewer</a>',
+      opacity: 0.65,
+      maxZoom: 18,
+      minZoom: 1
+    });
+    leafletWeatherLayer.addTo(map);
+  }
+
+  function addWeatherOverlayGoogle(map) {
+    if (googleWeatherOverlay) { googleWeatherOverlay.setMap(null); googleWeatherOverlay = null; }
+    if (!rainviewerTileBase || !map) return;
+    googleWeatherOverlay = new google.maps.ImageMapType({
+      getTileUrl: function(coord, zoom) {
+        const x = coord.x;
+        const y = coord.y;
+        const url = rainviewerTileBase
+          .replace('{z}', zoom)
+          .replace('{x}', x)
+          .replace('{y}', y);
+        return url;
+      },
+      tileSize: new google.maps.Size(256, 256),
+      name: 'Weather',
+      maxZoom: 18,
+      minZoom: 1
+    });
+    map.overlayMapTypes.push(googleWeatherOverlay);
+  }
+
+  function addEcmwfOverlayLeaflet(map, layerName) {
+    if (leafletEcmwfOverlay) { map.removeLayer(leafletEcmwfOverlay); leafletEcmwfOverlay = null; }
+    const url = ECMWF_SERVER + '/' + layerName + '.png?t=' + Date.now();
+    leafletEcmwfOverlay = L.imageOverlay(url, ECMWF_GLOBAL_BOUNDS, {
+      opacity: 0.65,
+      attribution: '&copy; <a href="https://www.ecmwf.int/">ECMWF</a> Open Data'
+    });
+    leafletEcmwfOverlay.addTo(map);
+  }
+
+  function addEcmwfOverlayGoogle(map, layerName) {
+    if (googleEcmwfOverlay) { googleEcmwfOverlay.setMap(null); googleEcmwfOverlay = null; }
+    if (!map) return;
+    const url = ECMWF_SERVER + '/' + layerName + '.png?t=' + Date.now();
+    const sw = new google.maps.LatLng(-90, -180);
+    const ne = new google.maps.LatLng(90, 180);
+    const bounds = new google.maps.LatLngBounds(sw, ne);
+    googleEcmwfOverlay = new google.maps.GroundOverlay(url, bounds, { opacity: 0.65 });
+    googleEcmwfOverlay.setMap(map);
+  }
+
+  function removeWeatherOverlay() {
+    if (leafletWeatherLayer && leafletMap) {
+      leafletMap.removeLayer(leafletWeatherLayer);
+      leafletWeatherLayer = null;
+    }
+    if (googleWeatherOverlay && googleMap) {
+      const idx = googleMap.overlayMapTypes.getArray().indexOf(googleWeatherOverlay);
+      if (idx !== -1) googleMap.overlayMapTypes.removeAt(idx);
+      googleWeatherOverlay = null;
+    }
+    if (leafletEcmwfOverlay && leafletMap) {
+      leafletMap.removeLayer(leafletEcmwfOverlay);
+      leafletEcmwfOverlay = null;
+    }
+    if (googleEcmwfOverlay && googleMap) {
+      googleEcmwfOverlay.setMap(null);
+      googleEcmwfOverlay = null;
+    }
+  }
+
+  function initLeaflet() {
+    if (googleMap) { googleMap = null; googlePolyline = null; googleBoatMarker = null; googleWeatherOverlay = null; googleEcmwfOverlay = null; }
+    if (leafletMap) { leafletMap.remove(); leafletMap = null; routeLine = null; boatMarker = null; leafletWaypointLayer = null; leafletWeatherLayer = null; leafletEcmwfOverlay = null; }
+    mapEl.innerHTML = '';
+    leafletMap = L.map(mapEl).setView([20, -140], 4);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+      maxZoom: 19
+    }).addTo(leafletMap);
+    L.tileLayer('https://tiles.openseamap.org/seamark/{z}/{x}/{y}.png', {
+      attribution: '&copy; <a href="https://www.openseamap.org">OpenSeaMap</a>',
+      maxZoom: 18,
+      minZoom: 2
+    }).addTo(leafletMap);
+    addGraticuleToLeaflet(leafletMap);
+    addWaypointsToLeaflet(leafletMap);
+    if (weatherLayer === 'radar' && rainviewerTileBase) addWeatherOverlayLeaflet(leafletMap);
+    if (weatherLayer === 'wind' || weatherLayer === 'gusts' || weatherLayer === 'waves') addEcmwfOverlayLeaflet(leafletMap, weatherLayer);
+    if (points.length) {
+      const latlngs = points.map(p => [p.lat, p.lng]);
+      routeLine = L.polyline(latlngs, { color: '#38bdf8', weight: 3, opacity: 0.9 }).addTo(leafletMap);
+      boatIconNormal = L.divIcon({
+        className: 'boat-marker',
+        html: '<span style="font-size:28px;line-height:1">⛵</span>',
+        iconSize: [28, 28],
+        iconAnchor: [14, 14]
+      });
+      boatIconNukuHiva = L.divIcon({
+        className: 'boat-marker',
+        html: '<img src="' + easterEggSvg + '" width="48" height="48" alt="">',
+        iconSize: [48, 48],
+        iconAnchor: [24, 24]
+      });
+      boatMarker = L.marker(latlngs[0], { icon: boatIconNormal }).addTo(leafletMap);
+      leafletMap.fitBounds(L.latLngBounds(latlngs), { padding: [30, 30] });
+    }
+  }
+
+  function initGoogle() {
+    if (leafletMap) { leafletMap.remove(); leafletMap = null; routeLine = null; boatMarker = null; leafletWaypointLayer = null; leafletWeatherLayer = null; leafletEcmwfOverlay = null; }
+    if (googleMap) { googleMap = null; googlePolyline = null; googleBoatMarker = null; }
+    if (googleWeatherOverlay) googleWeatherOverlay = null;
+    if (googleEcmwfOverlay) googleEcmwfOverlay = null;
+    googleWaypointMarkers.forEach(m => m.setMap(null));
+    googleWaypointMarkers = [];
+    const key = (googleApiKeyInput && googleApiKeyInput.value) ? googleApiKeyInput.value.trim() : '';
+    if (!key) {
+      setStatus('Enter a Google Maps API key to use Google Maps.');
+      document.querySelector('input[name="provider"][value="openseamap"]').checked = true;
+      provider = 'openseamap';
+      useGoogle = false;
+      initLeaflet();
+      return;
+    }
+    mapEl.innerHTML = '';
+    function createGoogleMap() {
+      googleMap = new google.maps.Map(mapEl, {
+        zoom: 4,
+        center: { lat: 20, lng: -140 },
+        mapTypeId: 'hybrid'
+      });
+      addGraticuleToGoogle(googleMap);
+      addWaypointsToGoogle(googleMap);
+      if (weatherLayer === 'radar' && rainviewerTileBase) addWeatherOverlayGoogle(googleMap);
+      if (weatherLayer === 'wind' || weatherLayer === 'gusts' || weatherLayer === 'waves') addEcmwfOverlayGoogle(googleMap, weatherLayer);
+      if (points.length) {
+        const path = points.map(p => ({ lat: p.lat, lng: p.lng }));
+        googlePolyline = new google.maps.Polyline({
+          path,
+          strokeColor: '#38bdf8',
+          strokeOpacity: 0.9,
+          strokeWeight: 3,
+          map: googleMap
+        });
+        googleBoatMarker = new google.maps.Marker({
+          position: path[0],
+          map: googleMap,
+          icon: {
+            path: google.maps.SymbolPath.CIRCLE,
+            scale: 10,
+            fillColor: '#38bdf8',
+            fillOpacity: 1,
+            strokeColor: '#0f172a',
+            strokeWeight: 2
+          },
+          zIndex: 100
+        });
+        const bounds = new google.maps.LatLngBounds();
+        path.forEach(p => bounds.extend(p));
+        googleMap.fitBounds(bounds, 30);
+      }
+    }
+    if (typeof google !== 'undefined' && google.maps) {
+      createGoogleMap();
+      return;
+    }
+    if (!googleScriptLoaded) {
+      googleScriptLoaded = true;
+      const script = document.createElement('script');
+      script.src = 'https://maps.googleapis.com/maps/api/js?key=' + encodeURIComponent(key);
+      script.async = true;
+      script.defer = true;
+      script.onload = createGoogleMap;
+      document.head.appendChild(script);
+    }
+  }
+
+  function getCurrentProvider() {
+    return document.querySelector('input[name="provider"]:checked').value;
+  }
+
+  function showMap() {
+    useGoogle = provider === 'google';
+    if (useGoogle) {
+      if (leafletMap) { leafletMap.remove(); leafletMap = null; routeLine = null; boatMarker = null; }
+      initGoogle();
+    } else {
+      initLeaflet();
+    }
+  }
+
+  function updateBoatPosition() {
+    if (points.length === 0) return;
+    const p = points[currentIndex];
+    const latlng = [p.lat, p.lng];
+    var dist = haversineMiles(p.lat, p.lng, NUKU_HIVA.lat, NUKU_HIVA.lng);
+    var nearNukuHiva = dist <= EASTER_EGG_RADIUS_MILES && easterEggEnabled;
+    if (boatMarker && leafletMap && boatIconNormal && boatIconNukuHiva) {
+      boatMarker.setLatLng(latlng);
+      boatMarker.setIcon(nearNukuHiva ? boatIconNukuHiva : boatIconNormal);
+      leafletMap.panTo(latlng);
+    }
+    if (googleBoatMarker && googleMap) {
+      googleBoatMarker.setPosition({ lat: p.lat, lng: p.lng });
+      googleBoatMarker.setIcon(nearNukuHiva ? {
+        url: easterEggSvg,
+        scaledSize: new google.maps.Size(48, 48),
+        anchor: new google.maps.Point(24, 24)
+      } : {
+        path: google.maps.SymbolPath.CIRCLE,
+        scale: 10,
+        fillColor: '#38bdf8',
+        fillOpacity: 1,
+        strokeColor: '#0f172a',
+        strokeWeight: 2
+      });
+      googleMap.panTo({ lat: p.lat, lng: p.lng });
+    }
+    updatePositionDDM();
+  }
+
+  function tick(timestamp) {
+    if (!lastTick) lastTick = timestamp;
+    const delta = (timestamp - lastTick) / 1000;
+    lastTick = timestamp;
+    const speed = SPEED_MULTIPLIERS[parseFloat(speedSelect.value)] || 1;
+    const advance = Math.max(1, Math.floor(delta * speed * 2));
+    currentIndex = Math.min(currentIndex + advance, points.length - 1);
+    if (trackSlider) trackSlider.value = currentIndex;
+    updateBoatPosition();
+    updatePositionDDM();
+    setStatus('Point ' + (currentIndex + 1) + ' / ' + points.length);
+    if (currentIndex >= points.length - 1) {
+      stopAnimation();
+      playBtn.textContent = 'Play';
+      setStatus('Route complete. ' + points.length + ' points.');
+      return;
+    }
+    animationId = requestAnimationFrame(tick);
+  }
+
+  function startAnimation() {
+    if (points.length === 0) return;
+    lastTick = 0;
+    playBtn.textContent = 'Pause';
+    animationId = requestAnimationFrame(tick);
+  }
+
+  function stopAnimation() {
+    if (animationId) cancelAnimationFrame(animationId);
+    animationId = null;
+  }
+
+  function playPause() {
+    if (currentIndex >= points.length - 1) return;
+    if (animationId) {
+      stopAnimation();
+      playBtn.textContent = 'Play';
+    } else {
+      startAnimation();
+    }
+  }
+
+  function reset() {
+    stopAnimation();
+    currentIndex = 0;
+    if (trackSlider) trackSlider.value = 0;
+    updateBoatPosition();
+    updatePositionDDM();
+    playBtn.textContent = 'Play';
+    setStatus('Point 1 / ' + points.length);
+  }
+
+  document.querySelector('.file-wrap').addEventListener('click', function () {
+    gpxFile.click();
+  });
+
+  waypointsFileInput.closest('.file-wrap').addEventListener('click', function () {
+    waypointsFileInput.click();
+  });
+
+  waypointsFileInput.addEventListener('change', function () {
+    const file = this.files[0];
+    if (!file) return;
+    const r = new FileReader();
+    r.onload = function () {
+      waypoints = parseWaypointsFile(r.result, file.name);
+      setStatus(waypoints.length ? 'Loaded ' + waypoints.length + ' waypoint(s).' : 'No waypoints found.');
+      showMap();
+    };
+    r.readAsText(file);
+  });
+
+  gpxFile.addEventListener('change', function () {
+    const file = this.files[0];
+    if (!file) return;
+    const r = new FileReader();
+    r.onload = function () {
+      applyLoadedPoints(parseGPX(r.result));
+    };
+    r.readAsText(file);
+  });
+
+  if (!isLocal && gpxUrlWrap) {
+    gpxUrlWrap.style.display = 'inline-flex';
+    function loadGpxFromUrl(url) {
+      if (!url || !url.trim()) return;
+      url = url.trim();
+      setStatus('Loading…');
+      fetch(url).then(function (res) {
+        if (!res.ok) throw new Error(res.status + ' ' + res.statusText);
+        return res.text();
+      }).then(function (text) {
+        applyLoadedPoints(parseGPX(text));
+      }).catch(function (err) {
+        setStatus('Failed to load: ' + (err.message || err));
+      });
+    }
+    if (gpxUrlLoadBtn) {
+      gpxUrlLoadBtn.addEventListener('click', function () {
+        loadGpxFromUrl(gpxUrlInput ? gpxUrlInput.value : '');
+      });
+    }
+    if (gpxUrlInput) {
+      gpxUrlInput.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') loadGpxFromUrl(gpxUrlInput.value);
+      });
+    }
+    setStatus('Loading SV_Keeldragger.gpx…');
+    fetch('SV_Keeldragger.gpx').then(function (res) {
+      if (!res.ok) throw new Error(res.status);
+      return res.text();
+    }).then(function (text) {
+      applyLoadedPoints(parseGPX(text));
+    }).catch(function () {
+      setStatus('SV_Keeldragger.gpx not found. Open a file or enter a URL.');
+    });
+  }
+
+  if (trackSlider) {
+    trackSlider.addEventListener('input', function () {
+      if (points.length === 0) return;
+      stopAnimation();
+      playBtn.textContent = 'Play';
+      currentIndex = parseInt(this.value, 10);
+      updateBoatPosition();
+      updatePositionDDM();
+      setStatus('Point ' + (currentIndex + 1) + ' / ' + points.length);
+    });
+  }
+
+  if (weatherLayerSelect) {
+    weatherLayerSelect.addEventListener('change', function () {
+      weatherLayer = this.value;
+      removeWeatherOverlay();
+      if (weatherLayer === 'off') {
+        setStatus('');
+        return;
+      }
+      if (weatherLayer === 'radar') {
+        fetchRainViewerTileBase().then(function (base) {
+          rainviewerTileBase = base;
+          if (!base) {
+            setStatus('Radar temporarily unavailable.');
+            weatherLayerSelect.value = 'off';
+            weatherLayer = 'off';
+            return;
+          }
+          if (leafletMap) addWeatherOverlayLeaflet(leafletMap);
+          if (googleMap) addWeatherOverlayGoogle(googleMap);
+          setStatus('Weather: Radar (RainViewer).');
+        });
+        return;
+      }
+      if (weatherLayer === 'wind' || weatherLayer === 'gusts' || weatherLayer === 'waves') {
+        if (leafletMap) addEcmwfOverlayLeaflet(leafletMap, weatherLayer);
+        if (googleMap) addEcmwfOverlayGoogle(googleMap, weatherLayer);
+        setStatus('Weather: ' + weatherLayer + ' (ECMWF). Start ecmwf_weather_server.py if not visible.');
+      }
+    });
+  }
+
+  providerRadios.forEach(r => {
+    r.addEventListener('change', function () {
+      provider = getCurrentProvider();
+      googleKeyWrap.style.display = provider === 'google' ? 'flex' : 'none';
+      if (points.length) showMap();
+    });
+  });
+
+  playBtn.addEventListener('click', playPause);
+  resetBtn.addEventListener('click', reset);
+
+  (function () {
+    var titleClicks = 0;
+    var titleClickTimer = null;
+    var titleEl = document.getElementById('appTitle');
+    if (titleEl) {
+      titleEl.addEventListener('click', function () {
+        titleClicks++;
+        if (titleClickTimer) clearTimeout(titleClickTimer);
+        if (titleClicks >= 5) {
+          titleClicks = 0;
+          easterEggEnabled = !easterEggEnabled;
+          setStatus(easterEggEnabled ? 'Easter egg on 🏝️' : 'Easter egg off');
+          if (points.length) updateBoatPosition();
+          titleClickTimer = setTimeout(function () { setStatus(''); }, 2000);
+          return;
+        }
+        titleClickTimer = setTimeout(function () { titleClicks = 0; }, 1500);
+      });
+    }
+  })();
+
+  document.querySelector('input[name="provider"][value="openseamap"]').checked = true;
+  initLeaflet();
+})();
+  </script>
+</body>
+</html>
