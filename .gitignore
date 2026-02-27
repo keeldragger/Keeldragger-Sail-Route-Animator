@@ -17,3 +17,6 @@ venv/
 
 # Editor / IDE
 .Trash/
+
+# Deploy config (AWS resource IDs / ARNs)
+deploy-*.json

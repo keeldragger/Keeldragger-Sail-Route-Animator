@@ -4,8 +4,8 @@ A single-page web app that animates sailboat tracks on a map. Load a GPX track, 
 
 ## Features
 
-- **Open GPX** – Load a track from a local file or (when hosted on a web server) from a URL. Defaults to `SV_Keeldragger.gpx` in the same directory when published.
-- **Waypoints** – Load a `.wpt` (DDM) or `.gpx` waypoints file; labels and coordinates show on the map.
+- **Open GPX** – Local: pick a file. On a web server: defaults to `SV_Keeldragger.gpx` in the same directory, or enter a URL to load a track from elsewhere (subject to CORS).
+- **Waypoints** – Local: pick a `.wpt` file. On a web server: enter a URL to load waypoints (`.wpt` DDM or `.gpx`); labels and coordinates show on the map.
 - **Map** – OpenSeaMap (Leaflet) or Google Maps. Graticule (equator + 10° grid).
 - **Playback** – Speed control (0.5×–30×), play/pause, reset, and a track slider to scrub position.
 - **Position** – Current lat/lon in DDM plus UTC and Pacific (PST/PDT) date/time when the track has timestamps.
@@ -18,13 +18,16 @@ A single-page web app that animates sailboat tracks on a map. Load a GPX track, 
 
 1. Open `sail-route-animator.html` in a browser (or serve the folder with any static server).
 2. Click **Open GPX** and choose a GPX track file.
-3. Optionally load a waypoints file (e.g. `Leg1-MexToMarquesasWaypoints.wpt`).
+3. Optionally click **Waypoints** and choose a `.wpt` file (e.g. `Leg1-MexToMarquesasWaypoints.wpt`).
 4. Use **Play** or the slider to animate the route.
 
 ### Published on a web server
 
 - Place `sail-route-animator.html` and `SV_Keeldragger.gpx` in the same directory. The app will try to load `SV_Keeldragger.gpx` by default.
-- Use the **GPX URL** field to load a track from any URL (subject to CORS).
+- Use **GPX URL** to load a track from any URL (subject to CORS).
+- Use **Waypoints URL** to load waypoints from a URL (e.g. `https://…/Leg1-MexToMarquesasWaypoints.wpt`).
+
+**Live site:** [https://tracker.keeldragger.com](https://tracker.keeldragger.com)
 
 ## Filtering GPX by date
 
@@ -60,6 +63,18 @@ Then choose Wind, Gusts, or Waves in the animator’s Weather dropdown. The serv
 | `requirements-ecmwf.txt` | Python dependencies for the weather server. |
 | `ECMWF_WEATHER.md` | Notes on ECMWF S3 data and overlay usage. |
 | `*.gpx`, `*.wpt` | Sample tracks and waypoints. |
+
+## Redeploy to AWS
+
+Static files are served from S3 (us-west-2) behind CloudFront at `tracker.keeldragger.com`. To update the live site:
+
+```bash
+aws s3 cp sail-route-animator.html s3://keeldragger-tracker-us-west-2/index.html --content-type "text/html; charset=utf-8" --region us-west-2
+aws s3 cp sail-route-animator.html s3://keeldragger-tracker-us-west-2/sail-route-animator.html --content-type "text/html; charset=utf-8" --region us-west-2
+# Optional: update GPX or waypoints
+# aws s3 cp SV_Keeldragger.gpx s3://keeldragger-tracker-us-west-2/SV_Keeldragger.gpx --content-type "application/gpx+xml" --region us-west-2
+aws cloudfront create-invalidation --distribution-id E2REZAH29Z66K2 --paths "/*"
+```
 
 ## License
 
